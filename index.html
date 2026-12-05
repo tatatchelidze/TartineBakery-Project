@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tartine Bakery</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="top-banner">
+    <p><a href="#preorder">Click here</a> to pre-order your holiday pastry and pies</p>
+  </div>
+
+  <header class="header">
+
+<!---------burger menu-------->
+
+    <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-hidden="true">
+
+<label for="menu-toggle" class="burger-btn" aria-label="Open menu">
+  <span></span>
+  <span></span>
+  <span></span>
+</label>
+
+<div class="drawer-backdrop">
+  <label for="menu-toggle" class="drawer-overlay" aria-label="Close menu"></label>
+
+  <aside class="mobile-drawer" aria-label="Mobile navigation">
+    <label for="menu-toggle" class="drawer-close" aria-label="Close menu">&times;</label>
+
+    <nav class="drawer-nav">
+      <a href="#locations">LOCATIONS &gt;</a>
+      <a href="#about">ABOUT US &gt;</a>
+      <a href="#order">ORDER</a>
+      <a href="#press">PRESS</a>
+    </nav>
+  </aside>
+</div>
+
+    <nav class="header-left" aria-label="Primary Navigation">
+      <div class="nav-dropdown">
+  <a href="#locations" class="dropdown-toggle">LOCATIONS</a>
+  <div class="dropdown-menu">
+    <a href="#all-locations" class="dropdown-view-all">VIEW ALL</a>
+    <a href="bay-area" class="dropdown-region-link">Bay Area</a>
+    <a href="#the-bakery">The Bakery</a>
+    <a href="#silver-lake">Silver Lake</a>
+    <a href="#venice">Venice</a>
+  </div>
+</div>
+<div class="nav-dropdown">
+  <a href="#about" class="dropdown-toggle">ABOUT US</a>
+  <div class="dropdown-menu">
+    <a href="#about-view-all" class="dropdown-view-all">VIEW ALL</a>
+    <a href="#our-story">Our Story</a>
+    <a href="#our-bread">Our Bread</a>
+  </div>
+</div>
+    </nav>
+
+    <a href="#" class="logo">TARTINE</a>
+
+    <div class="header-right">
+      <a href="#shipping">NATIONAL SHIPPING</a>
+      <a href="#order" class="order-btn">ORDER</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Welcome to Tartine</h1>
+        <p>a thoughtful expression of modern craft through good food and warm experiences.</p>
+      </div>
+       <div class="hero-regions">
+        <a href="#bay-area" class="region-link">
+          <span class="region-title">Bay Area</span>
+          <span class="region-sub">4 locations →</span>
+        </a>
+        <a href="#la" class="region-link">
+          <span class="region-title">Los Angeles</span>
+          <span class="region-sub">7 locations →</span>
+        </a>
+        <a href="#korea" class="region-link">
+          <span class="region-title">Korea</span>
+          <span class="region-sub">8 locations →</span>
+        </a>
+      </div>
+    </section>
+
+<!------tartine happenings-->
+
+    <section class="happenings" id="happenings">
+  <div class="happenings-inner">
+    <div class="happenings-top-row">
+      <div class="happenings-header">
+        <h2>Tartine<br />Happenings</h2>
+      </div>
+
+      <div class="happenings-top-cards">
+        <article class="happening-card-top">
+          <div class="happening-media">
+            <img src="images/tartine_country_gloves.jpg" alt="Come Join Tartine" />
+            <span class="happening-badge">Come Join Tartine</span>
+          </div>
+          <p class="happening-text">
+            Rise Each Day. Warm Every Table. Join Tartine.
+          </p>
+          <a href="#join-tartine" class="happening-btn">JOIN TARTINE</a>
+        </article>
+
+        <article class="happening-card-top">
+          <div class="happening-media">
+            <img src="images/Bread_Crate_Amy_Holt__2_.jpg" alt="Nationwide shipping breads and pastries" />
+          </div>
+          <p class="happening-text">
+            Craving Tartine but you don't live in SF or LA? We're thrilled to offer nationwide shipping through <span class="goldbelly">Goldbelly</span>.
+          </p>
+          <a href="#order-nationwide" class="happening-btn">ORDER NATIONWIDE</a>
+        </article>
+      </div>
+    </div>
+
+    <div class="happenings-bottom-row">
+      <article class="happening-card-bottom">
+        <div class="happening-media">
+          <img src="images/prod33.jpg" alt="Special order cakes" />
+        </div>
+        <h3 class="happening-title">SPECIAL ORDER CAKES</h3>
+        <p class="happening-text">
+          Have a special event coming up? We can help with that. Please note that special order cakes require a seven day lead time.
+        </p>
+      </article>
+
+      <article class="happening-card-bottom">
+        <div class="happening-media">
+          <img src="images/prod18.jpg" alt="Pre order cakes and tarts" />
+        </div>
+        <h3 class="happening-title">PRE ORDER CAKES &amp; TARTS</h3>
+        <p class="happening-text">
+          Click the link below to pre-order a cake or tart.
+        </p>
+      </article>
+    </div>
+  </div>
+</section>
+  
+<!-------gift card-------->
+
+<section class="gift-card-section">
+  <div class="gift-card-grid">
+    <div class="gift-card-info">
+      <h2 class="gift-card-title">Gift cards</h2>
+      <p class="gift-card-text">
+        You can now buy a Tartine gift card online. You can send as a gift or treat yourself! Tartine gift cards can be redeemed at Tartine Bakery in SF, Tartine Manufactory, Tartine Inner Sunset as well as our 5 LA locations.
+      </p>
+      <a href="#" class="gift-card-link">BUY A GIFT CARD &rarr;</a>
+    </div>
+
+    <div class="gift-card-media">
+      <img src="images/tartine-manufactory-exterior_29309142961_o.jpg" alt="Tartine location facade">
+    </div>
+  </div>
+
+  <div class="inside-stories-intro">
+    <h3 class="inside-stories-title">Tartine: Inside Stories, Chapter 3: Stewardship</h3>
+    <p class="inside-stories-text">
+      The final exploration in the series.<br>
+      Watch Chapter 3 below:
+    </p>
+  </div>
+</section>
+
+<div class="inside-stories-video-wrap">
+  <iframe
+    src="https://player.vimeo.com/video/1189905369?title=0&byline=0&portrait=0"
+    title="Tartine: Inside Stories, Chapter 3: Stewardship"
+    allow="autoplay; fullscreen; picture-in-picture"
+    allowfullscreen>
+  </iframe>
+</div>
+
+<section class="about-craft-section">
+  <div class="about-craft-grid">
+    <div class="about-craft-media">
+      <img src="images/dough-turns.jpg" alt="Hands folding bread dough in a bowl">
+    </div>
+
+    <div class="about-craft-content">
+      <p class="about-craft-kicker">WHO WE ARE</p>
+      <h2 class="about-craft-heading">A thoughtful expression of modern craft.</h2>
+      <p class="about-craft-description">
+        Tartine began with a mission: bring bread with an old-soul into the lives of our friends and family in California.
+      </p>
+      <a href="#about" class="about-craft-link">LEARN ABOUT US &rarr;</a>
+    </div>
+  </div>
+
+  <blockquote class="about-quote-block">
+    <p class="about-quote-text">
+      “Fresh out of the oven, each loaf has a shell of blistered mahogany and an interior so chewy and preternaturally moist that it shimmers in the light”
+    </p>
+    <cite class="about-quote-source">Vogue</cite>
+  </blockquote>
+</section>
+
+<!----------vogue books---------->
+
+<section class="tartine-at-home-section">
+  <div class="tartine-at-home-grid">
+    <div class="tartine-books-carousel">
+      <div class="tartine-books-track" id="booksTrack">
+        <article class="tartine-book-card">
+          <div class="tartine-book-cover">
+            <img src="images/book-1.jpg" alt="BREAD BOOK Available for Pre-order">
+          </div>
+          <p class="tartine-book-caption">BREAD BOOK Available for Pre-order</p>
+        </article>
+
+        <article class="tartine-book-card">
+          <div class="tartine-book-cover">
+            <img src="images/book-2.jpg" alt="Tartine: A Classic Revisited on Amazon">
+          </div>
+          <p class="tartine-book-caption">Tartine: A Classic Revisited on Amazon</p>
+        </article>
+
+        <article class="tartine-book-card">
+          <div class="tartine-book-cover">
+            <img src="images/book-3.jpg" alt="Tartine All Day on Amazon">
+          </div>
+          <p class="tartine-book-caption">Tartine All Day on Amazon</p>
+        </article>
+
+        <article class="tartine-book-card">
+          <div class="tartine-book-cover">
+            <img src="images/book-4.jpg" alt="Tartine Bread">
+          </div>
+          <p class="tartine-book-caption">Tartine Bread</p>
+        </article>
+
+        <article class="tartine-book-card">
+          <div class="tartine-book-cover">
+            <img src="images/book-5.jpg" alt="Tartine">
+          </div>
+          <p class="tartine-book-caption">Tartine</p>
+        </article>
+
+        <article class="tartine-book-card">
+          <div class="tartine-book-cover">
+            <img src="images/book-6.jpg" alt="Tartine Book No 3">
+          </div>
+          <p class="tartine-book-caption">Tartine Book No 3</p>
+        </article>
+      </div>
+    </div>
+
+    <div class="tartine-at-home-content">
+      <h2 class="tartine-at-home-title">Tartine at home</h2>
+      <p class="tartine-at-home-text">
+        In 2010 we published TARTINE BREAD. The baking community was in shock that we would share our secret to the iconic Tartine Country Loaf. For us, the magic is in the endless thought and experimentation that goes into making each loaf: learning to push the boundaries of what we do, so more people can enjoy it.
+      </p>
+    </div>
+  </div>
+</section>
+
+  </main>
+  <script>
+  const dropdowns = document.querySelectorAll(".nav-dropdown");
+
+  dropdowns.forEach((dropdown) => {
+    const toggle = dropdown.querySelector(".dropdown-toggle");
+
+    toggle.addEventListener("click", (e) => {
+      e.preventDefault();
+      const isOpen = dropdown.classList.contains("open");
+
+      dropdowns.forEach((item) => item.classList.remove("open"));
+      if (!isOpen) {
+        dropdown.classList.add("open");
+      }
+    });
+  });
+
+  document.addEventListener("click", (e) => {
+    if (!e.target.closest(".nav-dropdown")) {
+      dropdowns.forEach((item) => item.classList.remove("open"));
+    }
+  });
+</script>
+</body>
+</html>
