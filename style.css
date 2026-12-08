@@ -5,7 +5,7 @@
 }
 
 :root {
-  --bg-cream: #FDF9F5;
+  --bg-cream: #FEFCFA;
   --bg-hero: #7c6855;
   --ink: #29251f;
   --ink-light: #ffffff;
@@ -30,7 +30,7 @@ body {
 .top-banner {
   width: 100%;
   height: 60px;
-  background-color: var(--bg-cream);
+  background-color: #FDF9F5;
   color: var(--ink);
   display: flex;
   align-items: center;
@@ -190,7 +190,7 @@ body {
 .hero {
   position: relative;
   width: 100%;
-  height: calc(100vh - 137px); /* 62px ბანერი + 75px ჰედერი */
+  height: calc(100vh - 137px);
   min-height: 0;
   padding: 28px 40px 24px 24px;
   display: flex;
@@ -208,57 +208,67 @@ body {
 .hero-content {
   align-self: flex-start;
   max-width: 680px;
-  margin: 600px 0 0;
+  margin-top: auto;
+  margin-left: clamp(40px, 18vw, 600px);
+  margin-bottom: 280px;
   text-align: left;
 }
 
 .hero h1 {
   font-family: var(--font-mono);
   font-size: 40px;
-  font-weight: 500;
-  line-height: 1.15;
+  font-weight: 400;
+  line-height: 1.2;
   letter-spacing: 0.03px;
-  margin-bottom: 70px;
+  margin-bottom: 40px;
 }
 
 .hero p {
   font-family: var(--font-mono);
   font-size: 16px;
-  font-weight: 600;
+  font-weight: 500;
   line-height: 1.65;
-  letter-spacing: 0.5px;
-  max-width: 245px;
+  letter-spacing: 0.9px;
+  width: 250px;
+  margin: 0;
   color: var(--ink-light);
 }
 
 .hero-regions {
-  width: 100%;
-  max-width: 636px;
+  width: auto;
+  max-width: none;
   display: grid;
   grid-template-columns: repeat(3, max-content);
-  gap: 100px;
-  margin: 48px 0 0 0;
-  transform: translateY(-60%);
+  justify-content: flex-start;
+  gap: 80px;
+  margin-top: 0;
+  margin-left: clamp(40px, 18vw, 500px);
+  margin-bottom: 50px;
+  transform: none;
 }
 
 .region-link {
   display: flex;
   flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
   gap: 4px;
   text-decoration: none;
   color: var(--ink-light);
 }
 
 .region-title {
-  font-size: 18px;
+  font-size: 16px;
   font-weight: 400;
+  letter-spacing: 0.06em;
   -webkit-text-stroke: 0.35px currentColor;
 }
 
 .region-sub {
-  font-size: 13px;
-  opacity: 0.85;
+  font-size: 12px;
+  opacity: 0.8;
   font-weight: 400;
+  letter-spacing: 0.05em;
   -webkit-text-stroke: 0.35px currentColor;
 }
 
@@ -1380,10 +1390,11 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: flex-end;
+  background-color: var(--ink-light);
   gap: 48px;
   width: 100%;
   margin: 72px 0 0;
-  padding: 24px 0 56px max(40px, calc((100vw - 1360px) / 2 + 40px));
+  padding: 24px 0 30px max(40px, calc((100vw - 1360px) / 2 + 40px));
   overflow: hidden;
 }
 
@@ -1408,16 +1419,18 @@ body {
 
 .tartine-footer-left {
   display: flex;
-  flex-direction: column;
-  gap: 56px;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 56px 118px;
 }
 
 .tartine-footer-columns {
   display: flex;
   align-items: flex-start;
-  gap: 110px;
-  font-size: 13px;
-  line-height: 1.95;
+  gap: 118px;
+  font-size: 15px;
+  line-height: 2.25;
 }
 
 .tartine-footer-contacts {
@@ -1429,6 +1442,7 @@ body {
 .tartine-footer-emails {
   display: flex;
   flex-direction: column;
+  letter-spacing: 2;
 }
 
 .tartine-footer-social {
@@ -1438,10 +1452,12 @@ body {
 }
 
 .tartine-footer-tagline {
+  flex-basis: 100%;
   margin: 0;
-  color: #c86d44;
-  font-size: 14px;
-  line-height: 1.45;
+  color: #973A31;
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 1.3;
   letter-spacing: 0.02em;
 }
 
@@ -1449,12 +1465,11 @@ body {
   position: absolute;
   right: 0;
   bottom: 0;
-  width: 340px;
-  height: 295px;
-  display: flex;
-  align-items: flex-end;
-  justify-content: flex-start;
-  padding: 0 36px 26px 86px;
+  width: 461px;
+  height: 336px;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
 }
 
 .tartine-footer-curve-img {
@@ -1462,73 +1477,111 @@ body {
   inset: 0;
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  object-position: left top;
-  opacity: 0.6;
+  object-fit: contain;
+  object-position: right bottom;
+  transform: translate(85px, 45px) scale(0.98) rotate(-2deg);
+  opacity: 0.72;
+  filter: contrast(1.2);
   pointer-events: none;
-  z-index: 0;
 }
 
 .tartine-footer-badge-content {
-  position: relative;
-  z-index: 1;
+  position: absolute;
+  right: 76px;
+  bottom: 25px;
+  z-index: 2;
+}
+
+.tartine-footer-badge-content ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.tartine-footer-badge-content a, li {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 14.5px;
+  color: #111111;
+  text-decoration: none;
 }
 
 .tartine-footer-brand {
-  font-size: 20px;
-  letter-spacing: 0.14em;
+  font-size: 25px;
+  font-weight: 400;
+  letter-spacing: 0.18em;
   color: #111111;
   margin-bottom: 12px;
 }
 
 .tartine-footer-legal {
   font-size: 12px;
-  line-height: 1.65;
+  line-height: 1.45;
+  letter-spacing: 0.03em;
   color: #111111;
 }
 
 @media (max-width: 1024px) {
+  .tartine-footer-columns,
+  .tartine-footer-emails {
+    display: none;
+  }
+
   .tartine-footer {
+    margin-top: 0;
     flex-direction: column;
-    align-items: flex-start;
-    padding: 24px 0 36px 24px;
-    gap: 40px;
-  }
-
-  .tartine-footer-columns {
-    gap: 56px;
-  }
-
-  .tartine-footer-badge {
-    width: 310px;
-    min-height: 270px;
-    padding: 32px 24px 20px 64px;
-  }
-}
-
-@media (max-width: 767px) {
-  .tartine-footer {
-    margin-top: 48px;
-    padding: 16px 0 28px 16px;
-    gap: 32px;
+    align-items: center;
+    text-align: center;
+    gap: 24px;
+    padding: 24px 16px 240px;
   }
 
   .tartine-footer-left {
-    gap: 36px;
-  }
-
-  .tartine-footer-columns {
+    display: flex;
     flex-direction: column;
-    gap: 24px;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
   }
 
   .tartine-footer-contacts {
-    gap: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+  }
+
+  .tartine-footer-social {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
   }
 
   .tartine-footer-badge {
-    width: 280px;
-    min-height: 250px;
-    padding: 28px 20px 18px 56px;
+    width: 340px;
+    height: 250px;
+    overflow: hidden;
+  }
+
+  .tartine-footer-badge-content {
+    right: 48px;
+    bottom: 44px;
+    text-align: left;
+  }
+
+  .tartine-footer-brand {
+    font-size: 16px;
+    letter-spacing: 0.12em;
+  }
+
+  .tartine-footer-badge-content ul li,
+  .tartine-footer-badge-content ul li a {
+    font-size: 11px;
+    line-height: 1.35;
   }
 }
