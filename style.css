@@ -1028,6 +1028,7 @@ body {
   padding-bottom: 10px;
   border-bottom: 1.5px solid var(--accent);
   color: #5a5455;
+  text-decoration: none;
 }
 
 @media (max-width: 860px) {
@@ -1041,5 +1042,493 @@ body {
 
   .about-quote-block {
     margin-top: 72px;
+  }
+}
+
+/* ---------- tartine books ---------- */
+
+
+.tartine-at-home-section {
+  width: 100%;
+  max-width: 1360px;
+  margin: 96px auto;
+  padding: 0 clamp(20px, 6vw, 80px);
+}
+
+.tartine-at-home-grid {
+  display: grid;
+  grid-template-columns: 1.45fr 0.8fr;
+  gap: clamp(32px, 5vw, 72px);
+  align-items: center;
+}
+
+.tartine-books-carousel {
+  min-width: 0;
+}
+
+.tartine-books-track {
+  --gap: clamp(20px, 2.5vw, 32px);
+  display: flex;
+  gap: var(--gap);
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.tartine-books-track::-webkit-scrollbar {
+  display: none;
+}
+
+.tartine-book-card {
+  flex: 0 0 calc((100% - var(--gap)) / 2);
+  scroll-snap-align: start;
+  display: flex;
+  flex-direction: column;
+  background-color: #f2f0ec;
+  padding: 28px 28px 22px;
+  cursor: pointer;
+  overflow: hidden;
+  transition: opacity 0.2s ease, filter 0.2s ease;
+}
+
+.tartine-book-cover {
+  background-color: transparent;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 4 / 3.2;
+  margin-bottom: 54px;
+}
+
+.tartine-book-cover:hover {
+  opacity: 0.78;
+}
+
+.tartine-book-cover img {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+}
+
+.tartine-book-cover img.is-bread-book {
+  width: auto;
+  height: auto;
+  max-width: 82%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.tartine-book-caption {
+  margin: auto 0 0;
+  padding-bottom: 15px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: clamp(16px, 0.95vw, 13px);
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: 0.1em;
+  color: #5a5455;
+  text-align: left;
+}
+
+.tartine-at-home-content {
+  text-align: left;
+  max-width: 440px;
+}
+
+.tartine-at-home-title {
+  margin: 0 0 24px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: clamp(16px, 1.3vw, 18px);
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: #231F20;
+}
+
+.tartine-at-home-text {
+  margin: 0;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: clamp(13px, 1.05vw, 14px);
+  font-weight: 400;
+  line-height: 1.75;
+  letter-spacing: 0.03em;
+  color: #3a3536;
+}
+
+.tartine-books-carousel {
+  position: relative;
+  min-width: 0;
+}
+
+.tartine-carousel-btn {
+  position: absolute;
+  top: 42%;
+  transform: translateY(-50%);
+  width: 18px;
+  height: 18px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background-color: #7c7775; /* მუქი ნაცრისფერი წრე, როგორც ფოტოზეა */
+  cursor: pointer;
+  z-index: 2;
+  outline: none;
+  transition: background-color 0.2s ease;
+}
+
+/* ისრის ჰორიზონტალური ღერო */
+.tartine-carousel-btn::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 7.5px;
+  height: 2px;
+  background-color: #f4f2ee; /* ღია ფერის ისარი შიგნით */
+  transform: translate(-50%, -50%);
+}
+
+/* ისრის წვერი (კუთხე) */
+.tartine-carousel-btn::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 4.5px;
+  height: 4.5px;
+  border-top: 2px solid #f4f2ee;
+  border-right: 2px solid #f4f2ee;
+}
+
+/* მარჯვენა ისრის წვერი */
+.tartine-carousel-btn--next::after {
+  right: 5px;
+  transform: translateY(-50%) rotate(45deg);
+}
+
+/* მარცხენა ისრის წვერი */
+.tartine-carousel-btn--prev::after {
+  left: 5px;
+  transform: translateY(-50%) rotate(-135deg);
+}
+
+/* ჰოვერზე ცოტა მუქდება, ჩარჩო არ უკეთდება */
+.tartine-carousel-btn:hover {
+  background-color: #231F20;
+}
+
+.tartine-carousel-btn:focus,
+.tartine-carousel-btn:active {
+  outline: none;
+  box-shadow: none;
+}
+
+.tartine-carousel-btn--prev {
+  left: -26px;
+}
+
+.tartine-carousel-btn--next {
+  right: -26px;
+}
+
+@media (max-width: 1024px) {
+  .tartine-at-home-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tartine-at-home-content {
+    max-width: 100%;
+  }
+
+  .tartine-book-card {
+    flex: 0 0 calc((100% - var(--gap)) / 2);
+    padding: 26px 24px 22px;
+  }
+
+  .tartine-book-cover {
+    aspect-ratio: 4 / 3.4;
+    margin-bottom: 48px;
+  }
+}
+
+@media (max-width: 767px) {
+  .tartine-at-home-section {
+    margin: 64px auto;
+  }
+
+  .tartine-at-home-title {
+    font-size: 14px;
+  }
+
+  .tartine-at-home-text,
+  .tartine-book-caption {
+    font-size: 12px;
+  }
+
+  .tartine-book-card {
+    flex: 0 0 100%;
+    padding: 28px 24px 22px;
+  }
+
+  .tartine-book-cover {
+    aspect-ratio: 4 / 3.5;
+    margin-bottom: 52px;
+  }
+
+  .tartine-carousel-btn--prev {
+    left: 6px;
+  }
+
+  .tartine-carousel-btn--next {
+    right: 6px;
+  }
+}
+
+/* images */
+
+.tartine-gallery-section {
+  display: block;
+  clear: both;
+  width: 100%;
+  max-width: 1360px;
+  margin: 80px auto;
+  padding: 0 40px;
+}
+
+.tartine-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 14px;
+}
+
+.gallery-item {
+  overflow: hidden;
+  background-color: #f2f0ec;
+}
+
+.gallery-item img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.gallery-item--third {
+  grid-column: span 2;
+  aspect-ratio: 3 / 4;
+}
+
+.gallery-item--full {
+  grid-column: span 6;
+  aspect-ratio: 16 / 7.5;
+}
+
+.gallery-item--wide {
+  grid-column: span 4;
+  aspect-ratio: 4 / 3.2;
+}
+
+.gallery-item--narrow {
+  grid-column: span 2;
+  aspect-ratio: 2 / 3.2;
+}
+
+@media (max-width: 767px) {
+  .tartine-gallery-section {
+    margin: 48px auto;
+    padding: 0 24px;
+  }
+
+  .tartine-gallery-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .gallery-item--third,
+  .gallery-item--wide,
+  .gallery-item--narrow {
+    grid-column: span 1;
+    aspect-ratio: auto;
+    height: 361px;
+  }
+
+  .gallery-item--full {
+    grid-column: span 1;
+    aspect-ratio: auto;
+    height: 180px; /* ან 150px, როგორც ორიგინალში იყო */
+  }
+
+  .gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center center;
+  }
+
+  .gallery-item--full img {
+    object-position: center 25%;
+  }
+}
+
+/* footer  */
+
+.tartine-footer {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 48px;
+  width: 100%;
+  margin: 72px 0 0;
+  padding: 24px 0 56px max(40px, calc((100vw - 1360px) / 2 + 40px));
+  overflow: hidden;
+}
+
+.tartine-footer ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.tartine-footer a {
+  color: #111111;
+  text-decoration: none;
+}
+
+.tartine-footer-list a:hover,
+.tartine-footer-emails a:hover,
+.tartine-footer-social a:hover,
+.tartine-footer-legal a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.tartine-footer-left {
+  display: flex;
+  flex-direction: column;
+  gap: 56px;
+}
+
+.tartine-footer-columns {
+  display: flex;
+  align-items: flex-start;
+  gap: 110px;
+  font-size: 13px;
+  line-height: 1.95;
+}
+
+.tartine-footer-contacts {
+  display: flex;
+  flex-direction: column;
+  gap: 34px;
+}
+
+.tartine-footer-emails {
+  display: flex;
+  flex-direction: column;
+}
+
+.tartine-footer-social {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.tartine-footer-tagline {
+  margin: 0;
+  color: #c86d44;
+  font-size: 14px;
+  line-height: 1.45;
+  letter-spacing: 0.02em;
+}
+
+.tartine-footer-badge {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 340px;
+  height: 295px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-start;
+  padding: 0 36px 26px 86px;
+}
+
+.tartine-footer-curve-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: left top;
+  opacity: 0.6;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.tartine-footer-badge-content {
+  position: relative;
+  z-index: 1;
+}
+
+.tartine-footer-brand {
+  font-size: 20px;
+  letter-spacing: 0.14em;
+  color: #111111;
+  margin-bottom: 12px;
+}
+
+.tartine-footer-legal {
+  font-size: 12px;
+  line-height: 1.65;
+  color: #111111;
+}
+
+@media (max-width: 1024px) {
+  .tartine-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 24px 0 36px 24px;
+    gap: 40px;
+  }
+
+  .tartine-footer-columns {
+    gap: 56px;
+  }
+
+  .tartine-footer-badge {
+    width: 310px;
+    min-height: 270px;
+    padding: 32px 24px 20px 64px;
+  }
+}
+
+@media (max-width: 767px) {
+  .tartine-footer {
+    margin-top: 48px;
+    padding: 16px 0 28px 16px;
+    gap: 32px;
+  }
+
+  .tartine-footer-left {
+    gap: 36px;
+  }
+
+  .tartine-footer-columns {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .tartine-footer-contacts {
+    gap: 20px;
+  }
+
+  .tartine-footer-badge {
+    width: 280px;
+    min-height: 250px;
+    padding: 28px 20px 18px 56px;
   }
 }
