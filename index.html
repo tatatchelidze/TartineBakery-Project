@@ -37,12 +37,36 @@
   <aside class="mobile-drawer" aria-label="Mobile navigation">
     <label for="menu-toggle" class="drawer-close" aria-label="Close menu">&times;</label>
 
-    <nav class="drawer-nav">
-      <a href="#locations">LOCATIONS &gt;</a>
-      <a href="#about">ABOUT US &gt;</a>
-      <a href="#order">ORDER</a>
-      <a href="#press">PRESS</a>
-    </nav>
+    <nav class="drawer-nav" aria-label="Drawer navigation">
+  <details class="drawer-dropdown">
+    <summary class="drawer-summary">
+      <span class="drawer-label">LOCATIONS</span>
+      <span class="drawer-arrow">&gt;</span>
+    </summary>
+    <div class="drawer-submenu">
+      <a href="locations.html" class="drawer-view-all">VIEW ALL</a>
+      <a href="#bay-area"><strong>Bay Area</strong></a>
+      <a href="#the-bakery">The Bakery</a>
+      <a href="#silver-lake">Silver Lake</a>
+      <a href="#venice">Venice</a>
+    </div>
+  </details>
+
+  <details class="drawer-dropdown">
+    <summary class="drawer-summary">
+      <span class="drawer-label">ABOUT US</span>
+      <span class="drawer-arrow">&gt;</span>
+    </summary>
+    <div class="drawer-submenu">
+      <a href="#about-view-all" class="drawer-view-all">VIEW ALL</a>
+      <a href="#our-story">Our Story</a>
+      <a href="#our-bread">Our Bread</a>
+    </div>
+  </details>
+
+  <a href="#order" class="drawer-link order-btn">ORDER</a>
+  <a href="#press" class="drawer-link">PRESS</a>
+</nav>
   </aside>
 </div>
 
@@ -50,8 +74,8 @@
       <div class="nav-dropdown">
   <a href="#locations" class="dropdown-toggle">LOCATIONS</a>
   <div class="dropdown-menu">
-    <a href="#all-locations" class="dropdown-view-all">VIEW ALL</a>
-    <a href="bay-area" class="dropdown-region-link">Bay Area</a>
+    <a href="locations.html" class="dropdown-view-all">VIEW ALL</a>
+    <a href="#bay-area" class="dropdown-region-link">Bay Area</a>
     <a href="#the-bakery">The Bakery</a>
     <a href="#silver-lake">Silver Lake</a>
     <a href="#venice">Venice</a>

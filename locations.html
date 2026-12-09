@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Locations - Tartine Bakery</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="top-banner">
+    <p><a href="#preorder">Click here</a> to pre-order your holiday pastry and pies</p>
+  </div>
+
+  <header class="header">
+
+<!---------burger menu-------->
+
+    <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-hidden="true">
+
+<label for="menu-toggle" class="burger-btn" aria-label="Open menu">
+  <span></span>
+  <span></span>
+  <span></span>
+</label>
+
+<div class="drawer-backdrop">
+  <label for="menu-toggle" class="drawer-overlay" aria-label="Close menu"></label>
+
+  <aside class="mobile-drawer" aria-label="Mobile navigation">
+    <label for="menu-toggle" class="drawer-close" aria-label="Close menu">&times;</label>
+
+    <nav class="drawer-nav" aria-label="Drawer navigation">
+  <details class="drawer-dropdown">
+    <summary class="drawer-summary">
+      <span class="drawer-label">LOCATIONS</span>
+      <span class="drawer-arrow">&gt;</span>
+    </summary>
+    <div class="drawer-submenu">
+      <a href="locations.html" class="drawer-view-all">VIEW ALL</a>
+      <a href="#bay-area"><strong>Bay Area</strong></a>
+      <a href="#the-bakery">The Bakery</a>
+      <a href="#silver-lake">Silver Lake</a>
+      <a href="#venice">Venice</a>
+    </div>
+  </details>
+
+  <details class="drawer-dropdown">
+    <summary class="drawer-summary">
+      <span class="drawer-label">ABOUT US</span>
+      <span class="drawer-arrow">&gt;</span>
+    </summary>
+    <div class="drawer-submenu">
+      <a href="#about-view-all" class="drawer-view-all">VIEW ALL</a>
+      <a href="#our-story">Our Story</a>
+      <a href="#our-bread">Our Bread</a>
+    </div>
+  </details>
+
+  <a href="#order" class="drawer-link order-btn">ORDER</a>
+  <a href="#press" class="drawer-link">PRESS</a>
+</nav>
+  </aside>
+</div>
+
+    <nav class="header-left" aria-label="Primary Navigation">
+      <div class="nav-dropdown">
+  <a href="#locations" class="dropdown-toggle">LOCATIONS</a>
+  <div class="dropdown-menu">
+    <a href="locations.html" class="dropdown-view-all">VIEW ALL</a>
+    <a href="#bay-area" class="dropdown-region-link">Bay Area</a>
+    <a href="#the-bakery">The Bakery</a>
+    <a href="#silver-lake">Silver Lake</a>
+    <a href="#venice">Venice</a>
+  </div>
+</div>
+<div class="nav-dropdown">
+  <a href="#about" class="dropdown-toggle">ABOUT US</a>
+  <div class="dropdown-menu">
+    <a href="#about-view-all" class="dropdown-view-all">VIEW ALL</a>
+    <a href="#our-story">Our Story</a>
+    <a href="#our-bread">Our Bread</a>
+  </div>
+</div>
+    </nav>
+
+    <a href="index.html" class="logo">TARTINE</a>
+
+    <div class="header-right">
+      <a href="#shipping">NATIONAL SHIPPING</a>
+      <a href="#order" class="order-btn">ORDER</a>
+    </div>
+  </header>
+
+  <main class="locations-page">
+    <section class="locations-hero" aria-label="Regions overview">
+      <div class="locations-hero-inner">
+        <div class="locations-hero-row">
+          <a href="#bay-area" class="region-card">
+            <span class="region-name">Bay Area</span>
+            <span class="region-count">4 locations</span>
+          </a>
+
+          <a href="#korea" class="region-card">
+            <span class="region-name">Korea</span>
+            <span class="region-count">8 locations</span>
+          </a>
+        </div>
+
+        <div class="locations-hero-bottom">
+          <a href="#la" class="region-card">
+            <span class="region-name">LA</span>
+            <span class="region-count">7 locations</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+  
+  <!----------burger-menu---------->
+
+  <script>
+  const dropdowns = document.querySelectorAll(".nav-dropdown");
+
+  dropdowns.forEach((dropdown) => {
+    const toggle = dropdown.querySelector(".dropdown-toggle");
+
+    toggle.addEventListener("click", (e) => {
+      e.preventDefault();
+      const isOpen = dropdown.classList.contains("open");
+
+      dropdowns.forEach((item) => item.classList.remove("open"));
+      if (!isOpen) {
+        dropdown.classList.add("open");
+      }
+    });
+  });
+
+  document.addEventListener("click", (e) => {
+    if (!e.target.closest(".nav-dropdown")) {
+      dropdowns.forEach((item) => item.classList.remove("open"));
+    }
+  });
+</script>
+
+</body>
+</html>

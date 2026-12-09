@@ -347,7 +347,8 @@ body {
     margin-top: 72px;
     display: flex;
     flex-direction: column;
-    gap: 24px;
+    gap: 15px;
+    font-weight: 500;
   }
 
   .drawer-nav a {
@@ -358,6 +359,108 @@ body {
     letter-spacing: 0.16em;
     text-transform: uppercase;
   }
+
+  .drawer-nav .order-btn,
+  .drawer-nav a.order-btn {
+   display: inline-block;
+   width: auto;
+   padding: 0 0 3px 0;
+   margin: 0;
+   background: transparent;
+   background-color: transparent;
+   color: var(--ink);
+   border-radius: 0;
+  }
+
+  .drawer-nav .order-btn:hover,
+  .drawer-nav a.order-btn:hover {
+   background: transparent;
+   background-color: transparent;
+   color: rgba(28, 28, 28, 0.58);
+   border-bottom-color: currentColor;
+  }
+
+  .drawer-summary {
+  list-style: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink);
+  transition: color 0.2s ease;
+}
+
+.drawer-summary::-webkit-details-marker {
+  display: none;
+}
+
+.drawer-label,
+.drawer-nav > a {
+  display: inline-block;
+  width: fit-content;
+  max-width: max-content;
+  align-self: flex-start;
+  padding-bottom: 3px;
+  border-bottom: 1px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.drawer-summary:hover,
+.drawer-nav > a:hover {
+  color: rgba(28, 28, 28, 0.58);
+}
+
+.drawer-summary:hover .drawer-label,
+.drawer-dropdown[open] .drawer-label,
+.drawer-nav > a:hover {
+  border-bottom-color: currentColor;
+}
+
+.drawer-arrow {
+  display: inline-block;
+  color: var(--accent);
+  font-weight: 600;
+  letter-spacing: 0;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.drawer-dropdown[open] .drawer-arrow {
+  transform: rotate(90deg);
+  color: var(--accent);
+}
+
+.drawer-submenu {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 16px 0 4px 12px;
+}
+
+.drawer-nav .drawer-submenu a {
+  text-transform: none;
+  font-size: 14.5px;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  padding-bottom: 2px;
+  border-bottom: 1px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.drawer-nav .drawer-submenu .drawer-view-all {
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 14px;
+}
+
+.drawer-nav .drawer-submenu a:hover {
+  color: rgba(28, 28, 28, 0.58);
+  border-bottom-color: currentColor;
+}
 
   .menu-toggle:checked ~ .drawer-backdrop {
     pointer-events: auto;
@@ -1583,5 +1686,89 @@ body {
   .tartine-footer-badge-content ul li a {
     font-size: 11px;
     line-height: 1.35;
+  }
+}
+
+
+
+/* locations - view all (page)  */
+
+
+.locations-hero {
+  background-color: #0B4A5D;
+  color: #ffffff;
+  min-height: 420px;
+  padding: 84px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.locations-hero-inner {
+  width: 100%;
+  max-width: 920px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 56px;
+}
+
+.locations-hero-row {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 48px;
+  justify-items: center;
+}
+
+.locations-hero-bottom {
+  display: flex;
+  justify-content: center;
+}
+
+.region-card {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  color: #ffffff;
+  text-decoration: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.region-card:hover {
+  opacity: 0.85;
+  transform: translateY(-2px);
+}
+
+.region-name {
+  font-family: var(--font-sans, system-ui, sans-serif);
+  font-size: clamp(28px, 3vw, 40px);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+
+.region-count {
+  font-family: var(--font-mono, monospace);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  opacity: 0.92;
+}
+
+@media (max-width: 767px) {
+  .locations-hero {
+    padding: 64px 20px;
+    min-height: auto;
+  }
+
+  .locations-hero-row {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .locations-hero-inner {
+    gap: 40px;
   }
 }
