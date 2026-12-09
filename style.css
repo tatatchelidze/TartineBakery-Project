@@ -173,6 +173,21 @@ body {
   letter-spacing: 0.14em;
 }
 
+.header a.logo--with-sub {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1.1;
+}
+
+.header a.logo--with-sub .logo-sub {
+  margin-top: 4px;
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+}
+
 .order-btn {
   background-color: var(--accent);
   color: var(--ink);
@@ -1492,7 +1507,6 @@ body {
   background-color: var(--ink-light);
   gap: 48px;
   width: 100%;
-  margin: 12px 0 0;
   padding: 24px 0 30px max(40px, calc((100vw - 1360px) / 2 + 40px));
   overflow: hidden;
 }
@@ -1827,7 +1841,7 @@ body {
   }
 }
 
-/* bay area  */
+/* bay area ------------------------------- */
 
 .region-section {
   padding: 32px 32px;
@@ -1987,7 +2001,6 @@ body {
     align-items: stretch;
   }
 
-  /* ლოკაციის სათაური (The Bakery, Venice, Hannam, Yangjae) ფოტოს თავზე მარჯვნივ */
   .location-details {
     display: contents;
   }
@@ -2021,7 +2034,6 @@ body {
     margin-bottom: 0;
   }
 
-  /* ფუტერის ცენტრირება 1024px-ის ქვემოთ */
   .footer-top {
     grid-template-columns: 1fr;
     gap: 40px;
@@ -2041,5 +2053,679 @@ body {
   .footer-bottom {
     margin-top: 48px;
     text-align: center;
+  }
+}
+
+
+
+/* THE BAKERY (PAGE) -------------------------------- */
+
+
+
+.bakery-hero {
+  position: relative;
+  min-height: calc(100vh - 115px);
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.bakery-hero-media {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.bakery-hero-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.bakery-hero-inner {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 100px 280px 800px;
+  padding: 56px 0 56px 32px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.bakery-info-card {
+  width: 100%;
+  max-width: 560px;
+  background-color: #f4f3ef;
+  color: #1c1c1c;
+  padding: 44px 48px;
+}
+
+.bakery-card-title {
+  margin: 0 0 22px;
+  font-size: clamp(26px, 2.2vw, 34px);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.bakery-card-address {
+  font-style: normal;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 13px;
+  line-height: 1.5;
+  margin-bottom: 28px;
+}
+
+.bakery-card-address a {
+  color: inherit;
+  text-decoration: none;
+  width: fit-content;
+}
+
+.bakery-card-label {
+  margin: 0 0 10px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.bakery-card-hours {
+  margin: 0 0 28px;
+}
+
+.bakery-hours-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 3px 0;
+  font-size: 12.5px;
+  line-height: 1.5;
+}
+
+.bakery-hours-row dt {
+  text-transform: uppercase;
+}
+
+.bakery-hours-row dd {
+  margin: 0;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.bakery-card-actions {
+  margin-bottom: 22px;
+}
+
+.bakery-order-link {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.bakery-card-email {
+  margin: 0;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  line-height: 1.45;
+}
+
+.bakery-card-email a {
+  color: inherit;
+  text-decoration: none;
+  text-underline-offset: 3px;
+}
+
+.bakery-card-email span {
+  font-weight: 600;
+}
+
+.bakery-card-address a:hover,
+.bakery-order-link:hover,
+.bakery-card-email a:hover {
+  opacity: 0.7;
+}
+
+@media (max-width: 900px) {
+  .bakery-hero {
+    min-height: auto;
+    display: block;
+  }
+
+  .bakery-hero-media {
+    position: relative;
+    height: 320px;
+  }
+
+  .bakery-hero-inner {
+    padding: 24px 20px;
+    justify-content: stretch;
+  }
+
+  .bakery-info-card {
+    max-width: none;
+    padding: 28px 22px;
+  }
+} 
+
+/* Order From The Bakery section -----------*/
+
+.bakery-order-section {
+  padding: 58px 24px 56px;
+  background-color: var(--ink-light);
+}
+
+.bakery-order-container {
+  max-width: 1360px;
+  margin: 0 auto;
+}
+
+.bakery-order-heading {
+  margin: 0 0 22px;
+  font-size: 18px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  line-height: 0.7em;
+  text-transform: uppercase;
+}
+
+.bakery-order-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.bakery-order-col {
+  min-height: 393px;
+  border: 1px solid rgba(28, 28, 28, 0.2);
+  padding: 60px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.bakery-order-col + .bakery-order-col {
+  border-left: 1px solid rgba(28, 28, 28, 0.2);
+}
+
+.bakery-order-col--now {
+  justify-content: flex-start;
+  background-color: #fdf9f5;
+}
+
+.bakery-order-col-title {
+  margin: 0 0 22px;
+  font-size: 18px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+.bakery-order-btn--single {
+  margin-top: 115px;
+}
+
+.bakery-order-btn-list {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.bakery-order-btn {
+  width: 100%;
+  max-width: 440px;
+  padding: 9px 18px;
+  background-color: var(--accent, #e07a22);
+  color: var(--ink, #1c1c1c);
+  text-decoration: none;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  transition: opacity 0.2s ease;
+}
+
+.bakery-order-btn:hover {
+  opacity: 0.88;
+}
+
+.bakery-order-btn-title {
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  line-height: 1.3;
+}
+
+.bakery-order-btn-sub {
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.3;
+}
+
+@media (max-width: 900px) {
+  .bakery-order-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .bakery-order-col {
+    padding: 24px 16px;
+  }
+
+  .bakery-order-col + .bakery-order-col {
+    border-left: none;
+    border-top: 1px solid rgba(28, 28, 28, 0.2);
+  }
+
+  .bakery-order-btn--single {
+    margin-top: 16px;
+  }
+}
+
+/* Bakery sub-navigation bar (About & Menus dropdowns)------- */
+
+.bakery-subnav-bar {
+  position: sticky;
+  top: 80px;
+  z-index: 90;
+  width: 100%;
+  background-color: #fdf9f5;
+  padding: 18px 24px;
+}
+
+.bakery-subnav-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.bakery-subnav-item {
+  position: relative;
+}
+
+.bakery-subnav-trigger {
+  background: transparent;
+  border: 2px solid transparent;
+  padding: 6px 10px;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--ink, #1c1c1c);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.bakery-subnav-item.is-open .bakery-subnav-trigger {
+  border-color: var(--ink, #1c1c1c);
+}
+
+.bakery-subnav-trigger:focus-visible {
+  outline: none;
+  border-color: var(--ink, #1c1c1c);
+}
+
+.bakery-subnav-chevron {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--accent, #e07a22);
+  line-height: 1;
+}
+
+.bakery-subnav-menu {
+  display: none;
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  min-width: 150px;
+  background-color: #fdf9f5;
+  font-weight: 500;
+  padding: 12px 16px;
+  z-index: 30;
+  flex-direction: column;
+  gap: 8px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+.bakery-subnav-item.is-open .bakery-subnav-menu {
+  display: flex;
+}
+
+.bakery-subnav-menu a {
+  font-size: 12.5px;
+  color: var(--ink, #1c1c1c);
+  text-decoration: none;
+  width: fit-content;
+}
+
+.bakery-subnav-menu a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* About The Bakery section -------------*/
+
+.bakery-about-section {
+  padding: 56px 24px 88px;
+  background-color: var(--ink-light);
+}
+
+.bakery-about-container {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.bakery-about-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 0;
+  align-items: start;
+}
+
+.bakery-about-row--orders {
+  margin-bottom: 56px;
+}
+
+.bakery-about-row--orders .bakery-about-col-right2 {
+  width: calc(100% + 40px);
+  max-width: none;
+  margin-left: -40px;
+}
+
+.bakery-about-row--orders .bakery-about-media--tall {
+  width: 100%;
+  aspect-ratio: auto;
+  overflow: visible;
+  background-color: transparent;
+}
+.bakery-about-row--orders .bakery-about-media--tall img {
+  width: 100%;
+  aspect-ratio: auto;
+  display: block;
+  object-fit: contain;
+}
+
+.bakery-about-row--intro {
+  margin-bottom: 80px;
+  margin-right: 180px;
+}
+
+.bakery-about-row--dining {
+  margin-bottom: 76px;
+}
+
+.bakery-about-title {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  line-height: 1.45;
+  text-transform: uppercase;
+  color: var(--ink, #1c1c1c);
+}
+
+.bakery-about-copy,
+.bakery-about-block {
+  max-width: 440px;
+}
+
+.bakery-about-copy p {
+  width: 700px;
+  margin: 0 0 22px;
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--ink, #1c1c1c);
+}
+
+.bakery-about-block p {
+  letter-spacing: 0.05em;
+}
+
+.bakery-about-copy p:last-child,
+.bakery-about-block p:last-child {
+  margin-bottom: 0;
+}
+
+.bakery-about-subhead {
+  margin: 0 0 14px;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink, #1c1c1c);
+}
+
+.bakery-about-col-right1 {
+  padding: 70px 0 0 110px;
+  font-size: 14px;
+}
+
+.bakery-about-col-right2 {
+  max-width: 100%;
+  height: 500px;
+  margin-left: -40px;
+}
+
+.bakery-about-col-left1 {
+  display: flex;
+  justify-content: left;
+  padding-top: 150px;
+}
+
+.bakery-about-menu-link {
+  margin-top: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 12.5px;
+}
+
+.bakery-about-menu-label {
+  color: var(--ink, #1c1c1c);
+}
+
+.bakery-about-text-link {
+  color: var(--ink, #1c1c1c);
+  text-decoration: none;
+  text-underline-offset: 3px;
+  width: fit-content;
+}
+
+.bakery-about-text-link:hover {
+  opacity: 0.7;
+}
+
+.bakery-about-action-link {
+  margin-top: 22px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink, #1c1c1c);
+  text-decoration: none;
+  border-bottom: 1.5px solid var(--accent);
+}
+
+.bakery-about-media {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background-color: rgba(28, 28, 28, 0.06);
+}
+
+.bakery-about-media--tall {
+  aspect-ratio: 1 / 1.05;
+}
+
+.bakery-about-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+@media (max-width: 900px) {
+  .bakery-about-section {
+    padding: 40px 20px 64px;
+  }
+
+  .bakery-about-row {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .bakery-about-row--intro,
+  .bakery-about-row--dining {
+    margin-bottom: 48px;
+  }
+
+  .bakery-about-copy,
+  .bakery-about-block {
+    max-width: none;
+  }
+
+  .bakery-about-row--orders .bakery-about-col-right1 {
+    order: -1;
+  }
+}
+
+/* Special Orders, Pre-Order & Catering section---------- */
+
+.bakery-showcase-section {
+  padding: 24px 24px 96px;
+}
+
+.bakery-showcase-container {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.bakery-showcase-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 48px;
+  row-gap: 64px;
+  align-items: start;
+}
+
+.bakery-showcase-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 68px;
+}
+
+.bakery-showcase-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.bakery-showcase-media {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background-color: rgba(28, 28, 28, 0.06);
+  margin-bottom: 24px;
+}
+
+.bakery-showcase-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.bakery-showcase-heading {
+  margin: 0 0 14px;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink, #1c1c1c);
+}
+
+.bakery-showcase-heading--titlecase {
+  font-size: 13px;
+  letter-spacing: 0.02em;
+  text-transform: none;
+}
+
+.bakery-showcase-copy {
+  max-width: 390px;
+  font-size: 12.5px;
+  line-height: 1.65;
+  color: var(--ink, #1c1c1c);
+}
+
+.bakery-showcase-copy p {
+  margin: 0 0 10px;
+}
+
+.bakery-showcase-copy p:last-child {
+  margin-bottom: 0;
+}
+
+.bakery-showcase-list {
+  margin: 8px 0 0;
+  padding-left: 18px;
+}
+
+.bakery-showcase-list li {
+  margin-bottom: 4px;
+}
+
+.bakery-showcase-link {
+  margin-top: 24px;
+  padding-bottom: 5px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  width: fit-content;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink, #1c1c1c);
+  text-decoration: none;
+  border-bottom: 1.5px solid var(--accent, #e07a22);
+}
+
+.bakery-showcase-link:hover {
+  opacity: 0.8;
+}
+
+@media (max-width: 900px) {
+  .bakery-showcase-section {
+    padding: 20px 20px 64px;
+  }
+
+  .bakery-showcase-grid {
+    grid-template-columns: 1fr;
+    gap: 44px;
+  }
+
+  .bakery-showcase-stack {
+    gap: 44px;
+  }
+
+  .bakery-showcase-copy {
+    max-width: none;
   }
 }

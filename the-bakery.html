@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Bakery - Tartine Bakery</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="top-banner">
+    <p><a href="#preorder">Click here</a> to pre-order your holiday pastry and pies</p>
+  </div>
+
+  <header class="header">
+
+<!---------burger menu-------->
+
+    <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-hidden="true">
+
+<label for="menu-toggle" class="burger-btn" aria-label="Open menu">
+  <span></span>
+  <span></span>
+  <span></span>
+</label>
+
+<div class="drawer-backdrop">
+  <label for="menu-toggle" class="drawer-overlay" aria-label="Close menu"></label>
+
+  <aside class="mobile-drawer" aria-label="Mobile navigation">
+    <label for="menu-toggle" class="drawer-close" aria-label="Close menu">&times;</label>
+
+    <nav class="drawer-nav" aria-label="Drawer navigation">
+  <details class="drawer-dropdown">
+    <summary class="drawer-summary">
+      <span class="drawer-label">LOCATIONS</span>
+      <span class="drawer-arrow">&gt;</span>
+    </summary>
+    <div class="drawer-submenu">
+  <a href="locations.html" class="drawer-view-all">VIEW ALL</a>
+  <a href="locations.html"><strong>Bay Area</strong></a>
+  <a href="the-bakery.html">The Bakery</a>
+  <a href="locations.html"><strong>LA</strong></a>
+  <a href="#venice">Venice</a>
+  <a href="#korea"><strong>Korea</strong></a>
+  <a href="#hannam">Hannam</a>
+  <a href="#korea-yangjae">Yangjae</a>
+</div>
+  </details>
+
+  <details class="drawer-dropdown">
+    <summary class="drawer-summary">
+      <span class="drawer-label">ABOUT US</span>
+      <span class="drawer-arrow">&gt;</span>
+    </summary>
+    <div class="drawer-submenu">
+      <a href="#about-view-all" class="drawer-view-all">VIEW ALL</a>
+      <a href="#our-story">Our Story</a>
+      <a href="#our-bread">Our Bread</a>
+    </div>
+  </details>
+
+  <a href="#order" class="drawer-link order-btn">ORDER</a>
+  <a href="#press" class="drawer-link">PRESS</a>
+</nav>
+  </aside>
+</div>
+
+    <nav class="header-left" aria-label="Primary Navigation">
+      <div class="nav-dropdown">
+  <a href="#locations" class="dropdown-toggle">LOCATIONS</a>
+  <div class="dropdown-menu">
+  <a href="locations.html" class="dropdown-view-all">VIEW ALL</a>
+  <a href="locations.html" class="dropdown-region-link"><strong>Bay Area</strong></a>
+  <a href="the-bakery.html">The Bakery</a>
+  <a href="locations.html" class="dropdown-region-link"><strong>LA</strong></a>
+  <a href="#venice">Venice</a>
+  <a href="#korea" class="dropdown-region-link"><strong>Korea</strong></a>
+  <a href="#hannam">Hannam</a>
+  <a href="#korea-yangjae">Yangjae</a>
+</div>
+</div>
+<div class="nav-dropdown">
+  <a href="#about" class="dropdown-toggle">ABOUT US</a>
+  <div class="dropdown-menu">
+    <a href="#about-view-all" class="dropdown-view-all">VIEW ALL</a>
+    <a href="#our-story">Our Story</a>
+    <a href="#our-bread">Our Bread</a>
+  </div>
+</div>
+    </nav>
+
+    <a href="index.html" class="logo logo--with-sub">
+        <span class="logo-main">TARTINE</span>
+        <span class="logo-sub">THE BAKERY</span>
+    </a>
+
+    <div class="header-right">
+      <a href="#shipping">NATIONAL SHIPPING</a>
+      <a href="#order" class="order-btn">ORDER</a>
+    </div>
+  </header>
+
+  <main>
+  <!----------The Bakery Hero Card Section------------>
+<section class="bakery-hero" aria-labelledby="bakery-card-title">
+  <div class="bakery-hero-media">
+    <img src="images/tartine_country_gloves.jpg" alt="Freshly baked sourdough loaves and baker glove at Tartine The Bakery" />
+  </div>
+
+  <div class="bakery-hero-inner">
+    <aside class="bakery-info-card">
+      <h1 id="bakery-card-title" class="bakery-card-title">The Bakery</h1>
+
+      <address class="bakery-card-address">
+        <span>600 Guerrero St</span>
+        <span>San Francisco, CA 94110</span>
+        <a href="tel:+14154872600">(415) 487-2600</a>
+      </address>
+
+      <div class="bakery-card-hours-block">
+        <p class="bakery-card-label">HOURS</p>
+        <dl class="bakery-card-hours">
+          <div class="bakery-hours-row"><dt>MON</dt><dd>7:30am - 6pm</dd></div>
+          <div class="bakery-hours-row"><dt>TUES</dt><dd>7:30am - 6pm</dd></div>
+          <div class="bakery-hours-row"><dt>WED</dt><dd>7:30am - 6pm</dd></div>
+          <div class="bakery-hours-row"><dt>THURS</dt><dd>7:30am - 6pm</dd></div>
+          <div class="bakery-hours-row"><dt>FRI</dt><dd>7:30am - 6pm</dd></div>
+          <div class="bakery-hours-row"><dt>SAT</dt><dd>7:30am - 6pm</dd></div>
+          <div class="bakery-hours-row"><dt>SUN</dt><dd>7:30am - 6pm</dd></div>
+        </dl>
+      </div>
+
+      <div class="bakery-card-actions">
+        <a href="#order" class="bakery-order-link">ORDER ONLINE</a>
+      </div>
+
+      <p class="bakery-card-email">
+        <span>EMAIL:</span>
+        <a href="mailto:info@tartinebakery.com">info@tartinebakery.com</a>
+      </p>
+    </aside>
+  </div>
+</section>
+
+<!-- --------Order From The Bakery Section--------- -->
+
+<section class="bakery-order-section" aria-labelledby="bakery-order-heading">
+  <div class="bakery-order-container">
+    <h2 id="bakery-order-heading" class="bakery-order-heading">ORDER FROM THE BAKERY</h2>
+
+    <div class="bakery-order-grid">
+      <div class="bakery-order-col bakery-order-col--now">
+        <h3 class="bakery-order-col-title">ORDER NOW</h3>
+
+        <a href="#order-pickup-delivery" class="bakery-order-btn bakery-order-btn--single">
+          <span class="bakery-order-btn-title">ORDER PICKUP OR DELIVERY</span>
+        </a>
+      </div>
+
+      <div class="bakery-order-col bakery-order-col--ahead">
+        <h3 class="bakery-order-col-title">ORDER AHEAD</h3>
+
+        <div class="bakery-order-btn-list">
+          <a href="#order-cakes-tarts-quiche" class="bakery-order-btn">
+            <span class="bakery-order-btn-title">ORDER CAKES, TARTS AND QUICHE</span>
+            <span class="bakery-order-btn-sub">Pre-order. Pick up only.</span>
+          </a>
+
+          <a href="#order-event-cakes" class="bakery-order-btn">
+            <span class="bakery-order-btn-title">ORDER SPECIAL EVENT CAKES</span>
+            <span class="bakery-order-btn-sub">Large cakes. Pick up only.</span>
+          </a>
+
+          <a href="#order-catering" class="bakery-order-btn">
+            <span class="bakery-order-btn-title">ORDER CATERING</span>
+            <span class="bakery-order-btn-sub">Pick up only. 3 day lead time. Minimum order $100.</span>
+          </a>
+
+          <a href="#order-holiday" class="bakery-order-btn">
+            <span class="bakery-order-btn-title">ORDER HOLIDAY</span>
+            <span class="bakery-order-btn-sub">Pre-order for the holidays.</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- --------Bakery Sub-Nav Dropdowns Section--------- -->
+
+<section class="bakery-subnav-bar" aria-label="Bakery quick navigation">
+  <div class="bakery-subnav-container">
+    <div class="bakery-subnav-item">
+      <button type="button" class="bakery-subnav-trigger" aria-expanded="false">
+        <span>About</span>
+        <span class="bakery-subnav-chevron" aria-hidden="true">∨</span>
+      </button>
+      <div class="bakery-subnav-menu">
+        <a href="#about-the-bakery">About</a>
+        <a href="#dining">Dining</a>
+        <a href="#order">Order</a>
+        <a href="#cakes">CAKES</a>
+        <a href="#gift-cards">Gift Cards</a>
+        <a href="locations.html">Location</a>
+      </div>
+    </div>
+
+    <div class="bakery-subnav-item">
+      <button type="button" class="bakery-subnav-trigger" aria-expanded="false">
+        <span>Menus</span>
+        <span class="bakery-subnav-chevron" aria-hidden="true">∨</span>
+      </button>
+      <div class="bakery-subnav-menu">
+        <a href="#bakery-menu">Bakery Menu</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!---------About The Bakery Section-------------->
+
+<section id="about-the-bakery" class="bakery-about-section" aria-labelledby="about-bakery-heading">
+  <div class="bakery-about-container">
+
+    <!-- Top intro row -->
+    <div class="bakery-about-row bakery-about-row--intro">
+      <div class="bakery-about-col-left">
+        <h2 id="about-bakery-heading" class="bakery-about-title">
+          ABOUT THE<br>
+          BAKERY
+        </h2>
+      </div>
+
+      <div class="bakery-about-col-right">
+        <div class="bakery-about-copy">
+          <p>
+            Tradition. Made Modern. Since 2002. Each morning we open our doors to our
+            neighbors with the fresh scent of croissants and newly baked morning buns.
+          </p>
+          <p>
+            Pastries, coffee, &amp; Savory items 7:30am to 6pm Daily Open most holidays. We only
+            close for Thanksgiving and Christmas day!
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Dining row: image left, text right -->
+    <div id="dining" class="bakery-about-row bakery-about-row--dining">
+      <div class="bakery-about-col-left">
+        <div class="bakery-about-media">
+          <img src="images/chrome_cQ0IMwXIyL.png" alt="Grilled sandwich served on a plate with carrots">
+        </div>
+      </div>
+
+      <div class="bakery-about-col-right1">
+        <div class="bakery-about-block">
+          <h3 class="bakery-about-subhead">DINING</h3>
+          <p>
+            Café seating available for guests after they have
+            ordered and paid at the register. Serving Coffee
+            Manufactory.
+          </p>
+          <p>
+            All attached PDF menus are sample menus. Visit our
+            online ordering pages for daily offerings.
+          </p>
+          <div id="bakery-menu" class="bakery-about-menu-link">
+            <span class="bakery-about-menu-label">Bakery Menu</span>
+            <a href="#view-menu" class="bakery-about-text-link">View Menu</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Orders row: text left, image right -->
+    <div id="order" class="bakery-about-row bakery-about-row--orders">
+      <div class="bakery-about-col-left1">
+        <div class="bakery-about-block">
+          <h3 class="bakery-about-subhead">ORDERS</h3>
+          <p>Orders are available online.</p>
+          <p>
+            Any questions you can reach us below:<br>
+            Email: info@tartinebakery.com<br>
+            Phone: (415) 487-2600
+          </p>
+          <a href="#order-online" class="bakery-about-action-link">
+            <span>ORDER</span>
+            <span aria-hidden="true">&rarr;</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="bakery-about-col-right2">
+        <div class="bakery-about-media bakery-about-media--tall">
+          <img src="images/chrome_djgWJvEj8P.png" alt="Freshly baked baguettes and loaves in the bakery">
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!----------Special Orders, Pre-Order & Catering Section----------->
+
+<section id="bakery-orders-catering" class="bakery-showcase-section" aria-label="Special orders, pre-order and catering">
+  <div class="bakery-showcase-container">
+
+    <div class="bakery-showcase-grid">
+
+      <!-- Left column: Special Order Cakes -->
+      <article class="bakery-showcase-card bakery-showcase-card--special">
+        <div class="bakery-showcase-media">
+          <img src="images/prod33.jpg" alt="Baker frosting a layered cake with a spatula">
+        </div>
+        <h3 class="bakery-showcase-heading">SPECIAL ORDER CAKES</h3>
+        <div class="bakery-showcase-copy">
+          <p>Do you have a special event coming up? We can help with that.</p>
+          <ul class="bakery-showcase-list">
+            <li>Please note these cakes require a seven day lead time.</li>
+          </ul>
+        </div>
+        <a href="#special-order-cakes" class="bakery-showcase-link">
+          <span>SPECIAL ORDER CAKES</span>
+          <span aria-hidden="true">&rarr;</span>
+        </a>
+      </article>
+
+      <!-- Right column: Pre-Order Cakes & Tarts + Catering -->
+      <div class="bakery-showcase-stack">
+
+        <article class="bakery-showcase-card bakery-showcase-card--preorder">
+          <div class="bakery-showcase-media">
+            <img src="images/prod18.jpg" alt="Tray of baked tarts topped with cream and chocolate">
+          </div>
+          <h3 class="bakery-showcase-heading">PRE ORDER CAKES &amp; TARTS</h3>
+          <div class="bakery-showcase-copy">
+            <p>Click the link below to pre-order a cake or tart.</p>
+          </div>
+          <a href="#preorder-cakes-tarts" class="bakery-showcase-link">
+            <span>ORDER CAKES AND TARTS</span>
+            <span aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+
+        <article class="bakery-showcase-card bakery-showcase-card--catering">
+          <div class="bakery-showcase-media bakery-showcase-media--catering">
+            <img src="images/chrome_rjNkORSu5A.png" alt="Catering table with croissants, pastries, juice and fruit">
+          </div>
+          <h3 class="bakery-showcase-heading bakery-showcase-heading--titlecase">Catering</h3>
+          <div class="bakery-showcase-copy">
+            <p>Cooking for a crowd is hard. Let Tartine help cater your next event!</p>
+          </div>
+          <a href="#preorder-catering" class="bakery-showcase-link">
+            <span>PRE-ORDER &amp; CATERING</span>
+            <span aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+  </main>
+
+
+
+
+
+  <!-----footer-------->
+
+  <footer class="tartine-footer">
+    <div class="tartine-footer-left">
+      <div class="tartine-footer-columns">
+        <ul class="tartine-footer-list">
+          <li><a href="locations.html">Locations</a></li>
+          <li><a href="#shipping">National Shipping</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#careers">Join Tartine</a></li>
+          <li><a href="#press">Press</a></li>
+        </ul>
+      </div>
+
+        <div class="tartine-footer-contacts">
+          <div class="tartine-footer-emails">
+            <a href="mailto:info@tartinebakery.com">info@tartinebakery.com</a>
+            <a href="mailto:info@tartinemanufactory.com">info@tartinemanufactory.com</a>
+            <a href="mailto:press@tartinebakery.com">press@tartinebakery.com</a>
+          </div>
+
+          <div class="tartine-footer-social">
+            <a href="https://www.facebook.com/tartinebakerysf/" target="blank" rel="noopener noreferrer">Facebook</a>
+            <span>/</span>
+            <a href="https://www.instagram.com/tartinebakery/?hl=en" target="blank" rel="noopener noreferrer">Instagram</a>
+          </div>
+        </div>
+
+      <p class="tartine-footer-tagline">
+        Rise each day.<br>
+        Warm every table.
+      </p>
+    </div>
+
+    <div class="tartine-footer-badge">
+      <img src="images/loaf-transparent.d38956d2.png" alt="" class="tartine-footer-curve-img">
+    </div>
+
+      <div class="tartine-footer-badge-content">
+        <div class="tartine-footer-brand">TARTINE</div>
+        <ul class="tartine-footer-legal">
+          <li>2025 Tartine</li>
+          <li>All rights reserved</li>
+          <li><a href="#privacy">Privacy Policy</a></li>
+          <li><a href="#do-not-sell">Do Not Sell or Share<br>My Personal<br>Information</a></li>
+          <li><a href="#sitemap">Site Map</a></li>
+          <li><a href="#terms">Terms of Service</a></li>
+        </ul>
+      </div>
+  </footer>
+
+<!----------burger-menu---------->
+
+  <script>
+  const dropdowns = document.querySelectorAll(".nav-dropdown");
+
+  dropdowns.forEach((dropdown) => {
+    const toggle = dropdown.querySelector(".dropdown-toggle");
+
+    toggle.addEventListener("click", (e) => {
+      e.preventDefault();
+      const isOpen = dropdown.classList.contains("open");
+
+      dropdowns.forEach((item) => item.classList.remove("open"));
+      if (!isOpen) {
+        dropdown.classList.add("open");
+      }
+    });
+  });
+
+  document.addEventListener("click", (e) => {
+    if (!e.target.closest(".nav-dropdown")) {
+      dropdowns.forEach((item) => item.classList.remove("open"));
+    }
+  });
+</script>
+
+<!---------the-bakery dropdown menu--------->
+
+<script>
+  document.querySelectorAll('.bakery-subnav-trigger').forEach((btn) => {
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const item = btn.closest('.bakery-subnav-item');
+      const isOpen = item.classList.contains('is-open');
+
+      document.querySelectorAll('.bakery-subnav-item.is-open').forEach((openItem) => {
+        if (openItem !== item) openItem.classList.remove('is-open');
+      });
+
+      item.classList.toggle('is-open', !isOpen);
+      btn.setAttribute('aria-expanded', String(!isOpen));
+    });
+  });
+
+  document.addEventListener('click', () => {
+    document.querySelectorAll('.bakery-subnav-item.is-open').forEach((openItem) => {
+      openItem.classList.remove('is-open');
+    });
+  });
+</script>
+
+</body>
+</html>
