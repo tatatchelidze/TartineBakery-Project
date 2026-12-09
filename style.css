@@ -1286,14 +1286,13 @@ body {
   padding: 0;
   border: none;
   border-radius: 50%;
-  background-color: #7c7775; /* მუქი ნაცრისფერი წრე, როგორც ფოტოზეა */
+  background-color: #7c7775;
   cursor: pointer;
   z-index: 2;
   outline: none;
   transition: background-color 0.2s ease;
 }
 
-/* ისრის ჰორიზონტალური ღერო */
 .tartine-carousel-btn::before {
   content: "";
   position: absolute;
@@ -1301,11 +1300,10 @@ body {
   left: 50%;
   width: 7.5px;
   height: 2px;
-  background-color: #f4f2ee; /* ღია ფერის ისარი შიგნით */
+  background-color: #f4f2ee;
   transform: translate(-50%, -50%);
 }
 
-/* ისრის წვერი (კუთხე) */
 .tartine-carousel-btn::after {
   content: "";
   position: absolute;
@@ -1316,19 +1314,16 @@ body {
   border-right: 2px solid #f4f2ee;
 }
 
-/* მარჯვენა ისრის წვერი */
 .tartine-carousel-btn--next::after {
   right: 5px;
   transform: translateY(-50%) rotate(45deg);
 }
 
-/* მარცხენა ისრის წვერი */
 .tartine-carousel-btn--prev::after {
   left: 5px;
   transform: translateY(-50%) rotate(-135deg);
 }
 
-/* ჰოვერზე ცოტა მუქდება, ჩარჩო არ უკეთდება */
 .tartine-carousel-btn:hover {
   background-color: #231F20;
 }
@@ -1407,7 +1402,7 @@ body {
   clear: both;
   width: 100%;
   max-width: 1360px;
-  margin: 80px auto;
+  margin: 20px auto;
   padding: 0 40px;
 }
 
@@ -1415,6 +1410,7 @@ body {
   display: grid;
   grid-template-columns: repeat(6, 1fr);
   gap: 14px;
+  padding-bottom: 72px;
 }
 
 .gallery-item {
@@ -1496,7 +1492,7 @@ body {
   background-color: var(--ink-light);
   gap: 48px;
   width: 100%;
-  margin: 72px 0 0;
+  margin: 12px 0 0;
   padding: 24px 0 30px max(40px, calc((100vw - 1360px) / 2 + 40px));
   overflow: hidden;
 }
@@ -1691,13 +1687,14 @@ body {
 
 
 
-/* locations - view all (page)  */
+/* locations - view all (page) ------------------------------ */
 
 
 .locations-hero {
+  width: 100%;
   background-color: #0B4A5D;
   color: #ffffff;
-  min-height: 420px;
+  min-height: 600px;
   padding: 84px 32px;
   display: flex;
   align-items: center;
@@ -1706,7 +1703,8 @@ body {
 
 .locations-hero-inner {
   width: 100%;
-  max-width: 920px;
+  max-width: 1380px;
+  padding: 64px 120px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -1716,8 +1714,9 @@ body {
 .locations-hero-row {
   width: 100%;
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 48px;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: clamp(32px, 6vw, 120px);
+  align-items: center;
   justify-items: center;
 }
 
@@ -1730,7 +1729,7 @@ body {
   display: inline-flex;
   flex-direction: column;
   align-items: center;
-  gap: 8px;
+  gap: 6px;
   color: #ffffff;
   text-decoration: none;
   transition: opacity 0.2s ease, transform 0.2s ease;
@@ -1738,37 +1737,309 @@ body {
 
 .region-card:hover {
   opacity: 0.85;
-  transform: translateY(-2px);
 }
 
 .region-name {
-  font-family: var(--font-sans, system-ui, sans-serif);
-  font-size: clamp(28px, 3vw, 40px);
+  font-family: var(--font-mono, monospace);
+  font-size: clamp(64px, 2.8vw, 42px);
   font-weight: 600;
   line-height: 1.15;
-  letter-spacing: -0.01em;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
 }
 
 .region-count {
   font-family: var(--font-mono, monospace);
-  font-size: 13px;
-  font-weight: 500;
-  letter-spacing: 0.08em;
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 0.09em;
   opacity: 0.92;
 }
 
 @media (max-width: 767px) {
   .locations-hero {
-    padding: 64px 20px;
-    min-height: auto;
-  }
-
-  .locations-hero-row {
-    grid-template-columns: 1fr;
-    gap: 40px;
+    min-height: 350px;
+    padding: 48px 20px;
+    align-items: center;
   }
 
   .locations-hero-inner {
+    padding: 24px 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 36px;
+  }
+
+  .locations-hero-row,
+  .locations-hero-bottom {
+    display: contents;
+  }
+
+  .region-card[href="#bay-area"] {
+    order: 1;
+  }
+
+  .region-card[href="#la"] {
+    order: 2;
+    animation: laRiseFromBottom 0.8s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+
+  .region-card[href="#korea"] {
+    order: 3;
+  }
+
+  .region-name {
+    font-size: 22px;
+  }
+
+  .region-count {
+    font-size: 16px;
+  }
+}
+
+@media (min-width: 768px) {
+  .region-card[href="#la"] {
+    animation: laDropFromTop 0.8s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+}
+
+@keyframes laRiseFromBottom {
+  from {
+    opacity: 0;
+    transform: translateY(100px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes laDropFromTop {
+  from {
+    opacity: 0;
+    transform: translateY(-100px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* bay area  */
+
+.region-section {
+  padding: 32px 32px;
+}
+
+.region-section-inner {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding-bottom: 72px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.region-section-heading {
+  text-align: center;
+  font-size: clamp(24px, 2.2vw, 32px);
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  margin-top: 0;
+  margin-bottom: 86px;
+}
+
+.location-item {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 96px;
+  align-items: center;
+}
+
+.location-media {
+  width: 100%;
+}
+
+.location-media img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  height: auto;
+  object-fit: cover;
+}
+
+.location-details {
+  max-width: 440px;
+}
+
+#korea .location-details  {
+  margin-top: -68px;
+}
+
+#korea-yangjae .location-item {
+  align-items: start;
+}
+
+#korea-yangjae .location-details {
+  margin-top: -12px;
+}
+
+#korea-yangjae .location-title {
+  margin-bottom: 140px;
+}
+
+#korea .location-title {
+  margin-bottom: 190px;
+}
+
+.location-title {
+  text-align: right;
+  font-size: clamp(20px, 1.8vw, 26px);
+  font-weight: 500;
+  margin-bottom: 32px;
+}
+
+.location-title-link {
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.location-address {
+  font-style: normal;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 24px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.location-address a {
+  color: inherit;
+  text-decoration: none;
+  margin-top: 2px;
+}
+
+.location-hours {
+  margin: 0 0 28px;
+}
+
+.hours-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 3px 0;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.hours-row dt {
+  text-transform: uppercase;
+}
+
+.hours-row dd {
+  margin: 0;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.location-social {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 24px;
+  font-size: 13px;
+}
+
+.location-social a {
+  color: #973a31;
+  text-decoration: none;
+  text-underline-offset: 3px;
+  width: fit-content;
+}
+
+.location-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.location-actions a {
+  color: inherit;
+  text-decoration: none;
+  width: fit-content;
+}
+
+.location-actions a:hover,
+.location-social a:hover,
+.location-address a:hover {
+  opacity: 0.7;
+}
+
+@media (max-width: 1024px) {
+  .location-item {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    align-items: stretch;
+  }
+
+  /* ლოკაციის სათაური (The Bakery, Venice, Hannam, Yangjae) ფოტოს თავზე მარჯვნივ */
+  .location-details {
+    display: contents;
+  }
+
+  .location-title {
+    order: -1;
+    text-align: right;
+    margin-bottom: 0;
+  }
+
+  #korea .location-title {
+    margin-bottom: 0;
+  }
+
+  .location-media {
+    order: 0;
+  }
+
+  .location-address,
+  .location-hours,
+  .location-social,
+  .location-actions {
+    order: 1;
+    max-width: none;
+  }
+
+  #korea-yangjae .location-details,
+  #korea-yangjae .location-title,
+  #korea-yangjae .location-address {
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+
+  /* ფუტერის ცენტრირება 1024px-ის ქვემოთ */
+  .footer-top {
+    grid-template-columns: 1fr;
     gap: 40px;
+    justify-items: center;
+    text-align: center;
+  }
+
+  .footer-nav,
+  .footer-emails {
+    align-items: center;
+  }
+
+  .footer-social {
+    justify-content: center;
+  }
+
+  .footer-bottom {
+    margin-top: 48px;
+    text-align: center;
   }
 }
