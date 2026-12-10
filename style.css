@@ -18,6 +18,7 @@ html,
 body {
   max-width: 100%;
   overflow-x: clip;
+  scroll-behavior: smooth;
 }
 
 body {
@@ -2291,7 +2292,7 @@ li {
   }
 }
 
-/* Order From The Bakery section -----------*/
+/* Order From The Bakery (VENICE) section -----------*/
 
 .bakery-order-section {
   padding: 58px 24px 56px;
@@ -3259,10 +3260,9 @@ li {
   margin: 0;
   overflow: hidden;
   background-color: rgba(28, 28, 28, 0.05);
-  height: 460px; /* ქვედა 3 ვერტიკალური ფოტოს სიმაღლე */
+  height: 460px;
 }
 
-/* ზედა რიგი: მარცხენა ფართო, მარჯვენა შედარებით ვიწრო */
 .bakery-gallery-item--wide {
   grid-column: span 4;
   height: 490px;
@@ -3273,7 +3273,6 @@ li {
   height: 490px;
 }
 
-/* ქვედა რიგი: 3 თანაბარი სვეტი */
 .bakery-gallery-item:nth-child(n + 3) {
   grid-column: span 2;
 }
@@ -3301,5 +3300,108 @@ li {
   .bakery-gallery-item:nth-child(n + 3) {
     grid-column: auto;
     height: 353px;
+  }
+}
+
+
+/* VENICE (PAGE) -------------------------------  */
+
+
+.bakery-card-lead {
+  margin: 0 0 28px;
+  font-size: 13px;
+  line-height: 1.55;
+  color: inherit;
+}
+
+.venice-order-section .bakery-order-col {
+  min-height: 260px;
+  padding: 36px 20px;
+}
+
+.venice-order-section .bakery-order-btn--single {
+  margin-top: 44px;
+}
+
+/* burger, on site events & Catering Section---------------  */
+
+.venice-showcase-section .bakery-showcase-media {
+  aspect-ratio: 4 / 3;
+}
+
+.venice-showcase-section .bakery-showcase-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.venice-showcase-section h3 {
+  font-size: 24px;
+}
+
+.venice-bread-copy {
+  margin-bottom: 53px;
+}
+
+@media (max-width: 1024px) {
+  .venice-showcase-section,
+  .venice-showcase-section .bakery-showcase-container,
+  .venice-showcase-section .bakery-showcase-grid,
+  .venice-showcase-section .bakery-showcase-stack,
+  .venice-showcase-section .bakery-showcase-card {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  .venice-showcase-section .bakery-showcase-container {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .venice-showcase-section .bakery-showcase-media {
+    width: 100%;
+    max-width: 100%;
+    aspect-ratio: 4 / 3;
+    margin-left: 0;
+    margin-right: 0;
+    margin-bottom: 16px;
+  }
+
+  .venice-showcase-section .bakery-showcase-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .venice-showcase-section .bakery-showcase-copy {
+    max-width: 100%;
+    text-align: left;
+  }
+
+  .venice-showcase-section .bakery-showcase-link {
+    align-self: flex-start;
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .venice-showcase-section .bakery-showcase-media {
+    margin-bottom: 24px;
+  }
+
+  .venice-showcase-section .bakery-showcase-heading {
+    font-size: 16px;
+    margin-bottom: 8px;
+  }
+
+  .venice-showcase-section .bakery-showcase-copy {
+    font-size: 15px;
+    line-height: 1.65;
+  }
+
+  .venice-showcase-section .bakery-showcase-link {
+    font-size: 14px;
+    margin-top: 14px;
   }
 }

@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Venice - Tartine Bakery</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="top-banner">
+    <p><a href="#preorder">Click here</a> to pre-order your holiday pastry and pies</p>
+  </div>
+
+  <header class="header">
+
+<!---------burger menu-------->
+
+    <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-hidden="true">
+
+<label for="menu-toggle" class="burger-btn" aria-label="Open menu">
+  <span></span>
+  <span></span>
+  <span></span>
+</label>
+
+<div class="drawer-backdrop">
+  <label for="menu-toggle" class="drawer-overlay" aria-label="Close menu"></label>
+
+  <aside class="mobile-drawer" aria-label="Mobile navigation">
+    <label for="menu-toggle" class="drawer-close" aria-label="Close menu">&times;</label>
+
+    <nav class="drawer-nav" aria-label="Drawer navigation">
+  <details class="drawer-dropdown">
+    <summary class="drawer-summary">
+      <span class="drawer-label">LOCATIONS</span>
+      <span class="drawer-arrow">&gt;</span>
+    </summary>
+    <div class="drawer-submenu">
+  <a href="locations.html" class="drawer-view-all">VIEW ALL</a>
+  <a href="locations.html"><strong>Bay Area</strong></a>
+  <a href="the-bakery.html">The Bakery</a>
+  <a href="locations.html"><strong>LA</strong></a>
+  <a href="venice.html">Venice</a>
+  <a href="#korea"><strong>Korea</strong></a>
+  <a href="#hannam">Hannam</a>
+  <a href="#korea-yangjae">Yangjae</a>
+</div>
+  </details>
+
+  <details class="drawer-dropdown">
+    <summary class="drawer-summary">
+      <span class="drawer-label">ABOUT US</span>
+      <span class="drawer-arrow">&gt;</span>
+    </summary>
+    <div class="drawer-submenu">
+      <a href="#about-view-all" class="drawer-view-all">VIEW ALL</a>
+      <a href="#our-story">Our Story</a>
+      <a href="#our-bread">Our Bread</a>
+    </div>
+  </details>
+
+  <a href="#order" class="drawer-link order-btn">ORDER</a>
+  <a href="#press" class="drawer-link">PRESS</a>
+</nav>
+  </aside>
+</div>
+
+    <nav class="header-left" aria-label="Primary Navigation">
+      <div class="nav-dropdown">
+  <a href="#locations" class="dropdown-toggle">LOCATIONS</a>
+  <div class="dropdown-menu">
+  <a href="locations.html" class="dropdown-view-all">VIEW ALL</a>
+  <a href="locations.html" class="dropdown-region-link"><strong>Bay Area</strong></a>
+  <a href="the-bakery.html">The Bakery</a>
+  <a href="locations.html" class="dropdown-region-link"><strong>LA</strong></a>
+  <a href="#venice">Venice</a>
+  <a href="#korea" class="dropdown-region-link"><strong>Korea</strong></a>
+  <a href="#hannam">Hannam</a>
+  <a href="#korea-yangjae">Yangjae</a>
+</div>
+</div>
+<div class="nav-dropdown">
+  <a href="#about" class="dropdown-toggle">ABOUT US</a>
+  <div class="dropdown-menu">
+    <a href="#about-view-all" class="dropdown-view-all">VIEW ALL</a>
+    <a href="#our-story">Our Story</a>
+    <a href="#our-bread">Our Bread</a>
+  </div>
+</div>
+    </nav>
+
+    <a href="index.html" class="logo logo--with-sub">
+        <span class="logo-main">TARTINE</span>
+        <span class="logo-sub">VENICE</span>
+    </a>
+
+    <div class="header-right">
+      <a href="#shipping">NATIONAL SHIPPING</a>
+      <a href="#order" class="order-btn">ORDER</a>
+    </div>
+  </header>
+
+  <main>
+  <!----------The Bakery Hero Card Section------------>
+
+<section class="bakery-hero venice-hero" aria-labelledby="bakery-card-title">
+  <div class="bakery-hero-media">
+    <img src="images/Smoked_Salmon_Tartine_Amy_Holt__2_-1.jpg" alt="Freshly baked sourdough loaves and baker glove at Tartine The Bakery" />
+  </div>
+
+  <div class="bakery-hero-inner">
+    <aside class="bakery-info-card">
+    <p class="bakery-card-lead">
+    Visit our new store in the Venice neighborhood, boasting a beautiful patio and free parking. Our menu features exceptional French toast using our croissant bread, one of a kind soft scramble with salmon roe on labne, and all the Tartine classics.
+    </p>
+      <h1 id="bakery-card-title" class="bakery-card-title">Venice</h1>
+
+      <address class="bakery-card-address">
+        <span>2903 Lincoln Blvd #110</span>
+        <span>Santa Monica, CA 90405</span>
+        <a href="mailto:venice@tartinebakery.com">venice@tartinebakery.com</a>
+        <a href="tel:+14244437727">(424) 443-7727</a>
+      </address>
+
+      <div class="bakery-card-hours-block">
+        <p class="bakery-card-label">HOURS</p>
+        <p class="bakery-card-open-daily">OPEN DAILY: 7am - 3pm</p>
+        <dl class="bakery-card-hours">
+          <div class="bakery-hours-row"><dt>MON</dt><dd>7am - 3pm</dd></div>
+          <div class="bakery-hours-row"><dt>TUES</dt><dd>7am - 3pm</dd></div>
+          <div class="bakery-hours-row"><dt>WED</dt><dd>7am - 3pm</dd></div>
+          <div class="bakery-hours-row"><dt>THURS</dt><dd>7am - 3pm</dd></div>
+          <div class="bakery-hours-row"><dt>FRI</dt><dd>7am - 3pm</dd></div>
+          <div class="bakery-hours-row"><dt>SAT</dt><dd>7am - 3pm</dd></div>
+          <div class="bakery-hours-row"><dt>SUN</dt><dd>7am - 3pm</dd></div>
+        </dl>
+      </div>
+
+      <div class="bakery-card-actions">
+        <a href="#order" class="bakery-order-link">ORDER ONLINE</a>
+      </div>
+
+    </aside>
+  </div>
+</section>
+
+<!----------Order From The venice Section----------->
+
+<section class="bakery-order-section venice-order-section" aria-labelledby="bakery-order-heading">
+  <div class="bakery-order-container">
+    <h2 id="bakery-order-heading" class="bakery-order-heading">ORDER FROM THE VENICE</h2>
+
+    <div class="bakery-order-grid">
+      <div class="bakery-order-col bakery-order-col--now">
+        <h3 class="bakery-order-col-title">ORDER NOW</h3>
+
+        <a href="#order-pickup-delivery" class="bakery-order-btn bakery-order-btn--single">
+          <span class="bakery-order-btn-title">ORDER PICKUP OR DELIVERY</span>
+        </a>
+      </div>
+
+      <div class="bakery-order-col bakery-order-col--ahead">
+        <h3 class="bakery-order-col-title">ORDER AHEAD</h3>
+
+        <div class="bakery-order-btn-list">
+          
+          <a href="#order-catering" class="bakery-order-btn">
+            <span class="bakery-order-btn-title">ORDER CATERING</span>
+            <span class="bakery-order-btn-sub">Pick up only. 3 day lead time. Minimum order $100.</span>
+          </a>
+
+          <a href="#order-holiday" class="bakery-order-btn">
+            <span class="bakery-order-btn-title">ORDER HOLIDAY</span>
+            <span class="bakery-order-btn-sub">Pre-order for the holidays.</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!---------venice Sub-Nav Dropdowns Section----------->
+
+<section class="bakery-subnav-bar" aria-label="Bakery quick navigation">
+  <div class="bakery-subnav-container">
+    <div class="bakery-subnav-item">
+      <button type="button" class="bakery-subnav-trigger" aria-expanded="false">
+        <span>About</span>
+        <span class="bakery-subnav-chevron" aria-hidden="true">∨</span>
+      </button>
+      <div class="bakery-subnav-menu">
+        <a href="#bakery-orders-catering">Dining</a>
+        <a href="#bakery-orders-catering">Events + Catering</a>
+        <a href="#gift-cards">Gift Cards</a>
+        <a href="#location">Location</a>
+      </div>
+    </div>
+
+    <div class="bakery-subnav-item">
+      <button type="button" class="bakery-subnav-trigger" aria-expanded="false">
+        <span>Menus</span>
+        <span class="bakery-subnav-chevron" aria-hidden="true">∨</span>
+      </button>
+      <div class="bakery-subnav-menu">
+        <a href="#bakery-menu">All Day Menu</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!----------burger, on site events & Catering Section----------->
+
+<section id="bakery-orders-catering" class="bakery-showcase-section venice-showcase-section" aria-label="Special orders, pre-order and catering">
+  <div class="bakery-showcase-container">
+    <div class="bakery-showcase-grid">
+
+      <div class="bakery-showcase-stack">
+        <article class="bakery-showcase-card">
+          <div class="bakery-showcase-media">
+            <img src="images/chrome_Ub5XdtzDuA.png" alt="Assorted breads and pastries">
+          </div>
+          <div class="bakery-showcase-copy venice-bread-copy">
+            <p>We are open seven days a week for Dine-in, takeout, delivery and outdoor dining!</p>
+          </div>
+        </article>
+
+        <article class="bakery-showcase-card">
+          <div class="bakery-showcase-media">
+            <img src="images/chrome_XeC6lcRLis.png" alt="Tartine Venice exterior and patio">
+          </div>
+          <h3 class="bakery-showcase-heading bakery-showcase-heading--titlecase">On Site Events</h3>
+          <div class="bakery-showcase-copy">
+            <p>Whether you're looking for a full or half-day buy out, Tartine can help host your next event.</p>
+          </div>
+          <a href="#onsite-event" class="bakery-showcase-link">
+            <span>REQUEST AN ON-SITE EVENT</span>
+            <span aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+      </div>
+
+      <div class="bakery-showcase-stack">
+        <article class="bakery-showcase-card bakery-showcase-card--preorder">
+          <div class="bakery-showcase-media">
+            <img src="images/chrome_PHBoK0FmcG.png" alt="Burger on plate">
+          </div>
+          <div class="bakery-showcase-copy">
+            <p>All attached PDF menus are sample menus. Visit our online ordering pages for daily offerings.</p>
+          </div>
+          <a href="#order-online" class="bakery-showcase-link">
+            <span>ORDER ONLINE</span>
+            <span aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+
+        <article class="bakery-showcase-card bakery-showcase-card--catering">
+          <div class="bakery-showcase-media bakery-showcase-media--catering">
+            <img src="images/chrome_Ofbwg7c4C3.png" alt="Tarts and pastries">
+          </div>
+          <h3 class="bakery-showcase-heading bakery-showcase-heading--titlecase">catering</h3>
+          <div class="bakery-showcase-copy">
+            <p>Cooking for a crowd is hard. Let Tartine help cater your next event!</p>
+          </div>
+          <a href="#catering" class="bakery-showcase-link">
+            <span>ORDER CATERING</span>
+            <span aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-------gift card-------->
+
+<section id="gift-cards" class="gift-card-section">
+  <div class="gift-card-grid">
+    <div class="gift-card-info">
+      <h2 class="gift-card-title">Gift cards</h2>
+      <p class="gift-card-text">
+        You can now buy a Tartine gift card online. You can send as a gift or treat yourself! Tartine gift cards can be redeemed at all Tartine locations.
+      </p>
+      <a href="#" class="gift-card-link">BUY A GIFT CARD &rarr;</a>
+    </div>
+
+    <div class="gift-card-media">
+      <img src="images/chrome_MML0uhmasQ.png" alt="Tartine location facade">
+    </div>
+  </div>
+</section>
+
+  <!----------Visit The Bakery MAP------------------->
+
+<section id="location" class="bakery-visit-section" aria-label="Visit the bakery">
+  <div class="bakery-visit-container">
+    <div class="bakery-visit-row bakery-visit-row--location">
+
+      <div class="bakery-visit-map-col">
+        <div style="position:relative;width:600px;max-width:100%;height:450px;">
+<iframe width="100%" height="100%" src="https://www.google.com/maps?q=600+Guerrero+St%2C+San+Francisco%2C+CA+94110&amp;z=16&amp;t=m&amp;hl=en&amp;output=embed" style="border:0;display:block;width:100%;height:100%;" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Google Map of 600 Guerrero St, San Francisco, CA 94110"></iframe>
+</div>
+      </div>
+
+      <div class="bakery-visit-details-col">
+        <h2 class="bakery-visit-heading">Tartine Venice</h2>
+
+        <address class="bakery-visit-address">
+          <span>2903 Lincoln Blvd #110</span>
+          <span>Santa Monica, CA 90405</span>
+          <a href="mailto:venice@tartinebakery.com">venice@tartinebakery.com</a>
+          <a href="tel:4244437727">(424) 443-7727</a>
+        </address>
+
+        <dl class="bakery-visit-hours">
+          <div class="bakery-visit-hour-row">
+            <dt>MON</dt>
+            <dd>7am - 3pm</dd>
+          </div>
+          <div class="bakery-visit-hour-row">
+            <dt>TUES</dt>
+            <dd>7am - 3pm</dd>
+          </div>
+          <div class="bakery-visit-hour-row">
+            <dt>WED</dt>
+            <dd>7am - 3pm</dd>
+          </div>
+          <div class="bakery-visit-hour-row">
+            <dt>THURS</dt>
+            <dd>7am - 3pm</dd>
+          </div>
+          <div class="bakery-visit-hour-row">
+            <dt>FRI</dt>
+            <dd>7am - 3pm</dd>
+          </div>
+          <div class="bakery-visit-hour-row">
+            <dt>SAT</dt>
+            <dd>7am - 3pm</dd>
+          </div>
+          <div class="bakery-visit-hour-row">
+            <dt>SUN</dt>
+            <dd>7am - 3pm</dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+  </main>
+
+
+   <!-----footer-------->
+
+  <footer class="tartine-footer">
+    <div class="tartine-footer-left">
+      <div class="tartine-footer-columns">
+        <ul class="tartine-footer-list">
+          <li><a href="locations.html">Locations</a></li>
+          <li><a href="#shipping">National Shipping</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#careers">Join Tartine</a></li>
+          <li><a href="#press">Press</a></li>
+        </ul>
+      </div>
+
+        <div class="tartine-footer-contacts">
+          <div class="tartine-footer-emails">
+            <a href="mailto:info@tartinebakery.com">info@tartinebakery.com</a>
+            <a href="mailto:info@tartinemanufactory.com">info@tartinemanufactory.com</a>
+            <a href="mailto:press@tartinebakery.com">press@tartinebakery.com</a>
+          </div>
+
+          <div class="tartine-footer-social">
+            <a href="https://www.facebook.com/tartinebakerysf/" target="blank" rel="noopener noreferrer">Facebook</a>
+            <span>/</span>
+            <a href="https://www.instagram.com/tartinebakery/?hl=en" target="blank" rel="noopener noreferrer">Instagram</a>
+          </div>
+        </div>
+
+      <p class="tartine-footer-tagline">
+        Rise each day.<br>
+        Warm every table.
+      </p>
+    </div>
+
+    <div class="tartine-footer-badge">
+      <img src="images/loaf-transparent.d38956d2.png" alt="" class="tartine-footer-curve-img">
+    </div>
+
+      <div class="tartine-footer-badge-content">
+        <div class="tartine-footer-brand">TARTINE</div>
+        <ul class="tartine-footer-legal">
+          <li>2025 Tartine</li>
+          <li>All rights reserved</li>
+          <li><a href="#privacy">Privacy Policy</a></li>
+          <li><a href="#do-not-sell">Do Not Sell or Share<br>My Personal<br>Information</a></li>
+          <li><a href="#sitemap">Site Map</a></li>
+          <li><a href="#terms">Terms of Service</a></li>
+        </ul>
+      </div>
+  </footer>
+    
+
+
+  <script>
+  const dropdowns = document.querySelectorAll(".nav-dropdown");
+
+  dropdowns.forEach((dropdown) => {
+    const toggle = dropdown.querySelector(".dropdown-toggle");
+
+    toggle.addEventListener("click", (e) => {
+      e.preventDefault();
+      const isOpen = dropdown.classList.contains("open");
+
+      dropdowns.forEach((item) => item.classList.remove("open"));
+      if (!isOpen) {
+        dropdown.classList.add("open");
+      }
+    });
+  });
+
+  document.addEventListener("click", (e) => {
+    if (!e.target.closest(".nav-dropdown")) {
+      dropdowns.forEach((item) => item.classList.remove("open"));
+    }
+  });
+</script>
+
+<!---------the-bakery (venice) dropdown menu--------->
+
+<script>
+  document.querySelectorAll('.bakery-subnav-trigger').forEach((btn) => {
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const item = btn.closest('.bakery-subnav-item');
+      const isOpen = item.classList.contains('is-open');
+
+      document.querySelectorAll('.bakery-subnav-item.is-open').forEach((openItem) => {
+        if (openItem !== item) openItem.classList.remove('is-open');
+      });
+
+      item.classList.toggle('is-open', !isOpen);
+      btn.setAttribute('aria-expanded', String(!isOpen));
+    });
+  });
+
+  document.addEventListener('click', () => {
+    document.querySelectorAll('.bakery-subnav-item.is-open').forEach((openItem) => {
+      openItem.classList.remove('is-open');
+    });
+  });
+</script>
+
+</body>
+</html>
