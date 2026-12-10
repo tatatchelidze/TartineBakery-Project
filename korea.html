@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Korea - Tartine Bakery</title>
+</head>
+<body>
+    
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="top-banner">
+    <p><a href="#preorder">Click here</a> to pre-order your holiday pastry and pies</p>
+  </div>
+
+  <header class="header">
+
+<!---------burger menu-------->
+
+    <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-hidden="true">
+
+<label for="menu-toggle" class="burger-btn" aria-label="Open menu">
+  <span></span>
+  <span></span>
+  <span></span>
+</label>
+
+<div class="drawer-backdrop">
+  <label for="menu-toggle" class="drawer-overlay" aria-label="Close menu"></label>
+
+  <aside class="mobile-drawer" aria-label="Mobile navigation">
+    <label for="menu-toggle" class="drawer-close" aria-label="Close menu">&times;</label>
+
+    <nav class="drawer-nav" aria-label="Drawer navigation">
+  <details class="drawer-dropdown">
+    <summary class="drawer-summary">
+      <span class="drawer-label">LOCATIONS</span>
+      <span class="drawer-arrow">&gt;</span>
+    </summary>
+    <div class="drawer-submenu">
+  <a href="locations.html" class="drawer-view-all">VIEW ALL</a>
+  <a href="locations.html"><strong>Bay Area</strong></a>
+  <a href="the-bakery.html">The Bakery</a>
+  <a href="locations.html"><strong>LA</strong></a>
+  <a href="venice.html">Venice</a>
+  <a href="korea.html"><strong>Korea</strong></a>
+  <a href="#hannam">Hannam</a>
+  <a href="#korea-yangjae">Yangjae</a>
+</div>
+  </details>
+
+  <details class="drawer-dropdown">
+    <summary class="drawer-summary">
+      <span class="drawer-label">ABOUT US</span>
+      <span class="drawer-arrow">&gt;</span>
+    </summary>
+    <div class="drawer-submenu">
+      <a href="#about-view-all" class="drawer-view-all">VIEW ALL</a>
+      <a href="#our-story">Our Story</a>
+      <a href="#our-bread">Our Bread</a>
+    </div>
+  </details>
+
+  <a href="#order" class="drawer-link order-btn">ORDER</a>
+  <a href="#press" class="drawer-link">PRESS</a>
+</nav>
+  </aside>
+</div>
+
+    <nav class="header-left" aria-label="Primary Navigation">
+      <div class="nav-dropdown">
+  <a href="#locations" class="dropdown-toggle">LOCATIONS</a>
+  <div class="dropdown-menu">
+  <a href="locations.html" class="dropdown-view-all">VIEW ALL</a>
+  <a href="locations.html" class="dropdown-region-link"><strong>Bay Area</strong></a>
+  <a href="the-bakery.html">The Bakery</a>
+  <a href="locations.html" class="dropdown-region-link"><strong>LA</strong></a>
+  <a href="venice.html">Venice</a>
+  <a href="korea.html" class="dropdown-region-link"><strong>Korea</strong></a>
+  <a href="#hannam">Hannam</a>
+  <a href="#korea-yangjae">Yangjae</a>
+</div>
+</div>
+<div class="nav-dropdown">
+  <a href="#about" class="dropdown-toggle">ABOUT US</a>
+  <div class="dropdown-menu">
+    <a href="#about-view-all" class="dropdown-view-all">VIEW ALL</a>
+    <a href="#our-story">Our Story</a>
+    <a href="#our-bread">Our Bread</a>
+  </div>
+</div>
+    </nav>
+
+    <a href="index.html" class="logo logo--with-sub">
+        <span class="logo-main">TARTINE</span>
+    </a>
+
+    <div class="header-right">
+      <a href="#shipping">NATIONAL SHIPPING</a>
+      <a href="#order" class="order-btn">ORDER</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ---------Korea Map Hero Section--------- -->
+
+<section class="korea-map-section" aria-label="Korea locations map">
+  <div class="korea-map-container">
+    <h1 class="korea-map-title">Korea</h1>
+
+    <div class="korea-map-frame">
+      <img src="images/korea-all-locations-map.jpg" alt="Map of Tartine locations in Korea">
+    </div>
+  </div>
+</section>
+
+<!-- ---------Korea Location Section (Hannam)--------- -->
+
+<section id="hannam" class="korea-location-section" aria-label="Hannam location">
+  <div class="korea-location-container">
+    <div class="korea-location-top">
+      <div class="korea-location-map">
+        <img src="images/korea-hannam-map-1-768x625.jpg" alt="Map of Hannam location in Seoul">
+      </div>
+
+      <div class="korea-location-info">
+        <h2 class="korea-location-name">Hannam</h2>
+
+        <p class="korea-location-desc">
+          Opened in January 2018, Hannam is where Tartine Bakery first opened its doors in Korea. It is our flagship location in Seoul, bringing the spirit and flavors of Tartine's original San Francisco bakery to Korea.
+        </p>
+
+        <div class="korea-location-contact">
+          <p>22, Hannam-daero 18-gil, Yongsan-gu, Seoul</p>
+          <p>+82 2-792-2423</p>
+          <p><a href="mailto:hannam@tartinekorea.com">hannam@tartinekorea.com</a></p>
+        </div>
+
+        <div class="korea-location-hours">
+          <span>DAILY</span>
+          <span>08:00 - 19:00</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="korea-location-gallery">
+      <div class="korea-location-photo">
+        <img src="images/tartine-korea-hannam-1-1024x682.jpg" alt="Hannam bakery interior">
+      </div>
+      <div class="korea-location-photo">
+        <img src="images/tartine-korea-hannam-2-1024x1024.jpg" alt="Hannam bakery dining space">
+      </div>
+    </div>
+  </div>
+</section>
+
+    <!-----------Korea Location Section (Yangjae)----------->
+
+<section id="korea-yangjae" class="korea-location-section" aria-label="Yangjae location">
+  <div class="korea-location-container">
+    <div class="korea-location-top">
+      <div class="korea-location-map">
+        <img src="images/korea-yangjae-map-1.jpg" alt="Map of Yangjae location in Seoul">
+      </div>
+
+      <div class="korea-location-info">
+        <h2 class="korea-location-name">Yangjae</h2>
+
+        <p class="korea-location-desc">
+          Located on the first floor of Hyundai Motor Company's Yangjae office, Yangjae is a café dedicated to giving employees a moment of sweetness and relaxation in the middle of their day. On the third floor, Tartine Coffee Bar features a curated selection of roasters and serves pour-over coffee.
+        </p>
+
+        <p class="korea-location-note">
+          *Access is limited to Hyundai Motor Company employees.
+        </p>
+
+        <div class="korea-location-contact">
+          <p>1F &amp; 3F, 12, Heolleung-ro, Seocho-gu, Seoul</p>
+          <p>+82 70-4136-7987</p>
+          <p><a href="mailto:yangjae@tartinekorea.com">yangjae@tartinekorea.com</a></p>
+        </div>
+
+        <div class="korea-location-hours-list">
+          <div class="korea-location-hours">
+            <span>MON-FRI 1F</span>
+            <span>07:00 - 18:00</span>
+          </div>
+          <div class="korea-location-hours">
+            <span>MON-FRI 3F</span>
+            <span>08:00 - 17:00</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="korea-location-gallery korea-location-gallery--four">
+      <div class="korea-location-photo">
+        <img src="images/tartine-korea-yangjae-4-1024x683.jpg" alt="Yangjae bakery counter">
+      </div>
+      <div class="korea-location-photo">
+        <img src="images/tartine-korea-yangjae-2-1024x683.jpg" alt="Yangjae seating area">
+      </div>
+      <div class="korea-location-photo">
+        <img src="images/tartine-korea-yangjae-6-769x1024.jpg" alt="Yangjae coffee bar">
+      </div>
+      <div class="korea-location-photo">
+        <img src="images/tartine-korea-yangjae-5-1024x683.jpg" alt="Yangjae atrium interior">
+      </div>
+    </div>
+  </div>
+</section>
+
+  </main>
+
+
+   <!-----footer-------->
+
+  <footer class="tartine-footer">
+    <div class="tartine-footer-left">
+      <div class="tartine-footer-columns">
+        <ul class="tartine-footer-list">
+          <li><a href="locations.html">Locations</a></li>
+          <li><a href="#shipping">National Shipping</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#careers">Join Tartine</a></li>
+          <li><a href="#press">Press</a></li>
+        </ul>
+      </div>
+
+        <div class="tartine-footer-contacts">
+          <div class="tartine-footer-emails">
+            <a href="mailto:info@tartinebakery.com">info@tartinebakery.com</a>
+            <a href="mailto:info@tartinemanufactory.com">info@tartinemanufactory.com</a>
+            <a href="mailto:press@tartinebakery.com">press@tartinebakery.com</a>
+          </div>
+
+          <div class="tartine-footer-social">
+            <a href="https://www.facebook.com/tartinebakerysf/" target="blank" rel="noopener noreferrer">Facebook</a>
+            <span>/</span>
+            <a href="https://www.instagram.com/tartinebakery/?hl=en" target="blank" rel="noopener noreferrer">Instagram</a>
+          </div>
+        </div>
+
+      <p class="tartine-footer-tagline">
+        Rise each day.<br>
+        Warm every table.
+      </p>
+    </div>
+
+    <div class="tartine-footer-badge">
+      <img src="images/loaf-transparent.d38956d2.png" alt="" class="tartine-footer-curve-img">
+    </div>
+
+      <div class="tartine-footer-badge-content">
+        <div class="tartine-footer-brand">TARTINE</div>
+        <ul class="tartine-footer-legal">
+          <li>2025 Tartine</li>
+          <li>All rights reserved</li>
+          <li><a href="#privacy">Privacy Policy</a></li>
+          <li><a href="#do-not-sell">Do Not Sell or Share<br>My Personal<br>Information</a></li>
+          <li><a href="#sitemap">Site Map</a></li>
+          <li><a href="#terms">Terms of Service</a></li>
+        </ul>
+      </div>
+  </footer>
+
+
+
+  <!----------burger-menu---------->
+
+  <script>
+  const dropdowns = document.querySelectorAll(".nav-dropdown");
+
+  dropdowns.forEach((dropdown) => {
+    const toggle = dropdown.querySelector(".dropdown-toggle");
+
+    toggle.addEventListener("click", (e) => {
+      e.preventDefault();
+      const isOpen = dropdown.classList.contains("open");
+
+      dropdowns.forEach((item) => item.classList.remove("open"));
+      if (!isOpen) {
+        dropdown.classList.add("open");
+      }
+    });
+  });
+
+  document.addEventListener("click", (e) => {
+    if (!e.target.closest(".nav-dropdown")) {
+      dropdowns.forEach((item) => item.classList.remove("open"));
+    }
+  });
+</script>
+
+</body>
+</html>
