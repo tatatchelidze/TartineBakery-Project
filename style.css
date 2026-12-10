@@ -5,13 +5,13 @@
 }
 
 :root {
-  --bg-cream: #FEFCFA;
+  --bg-cream: #fefcfa;
   --bg-hero: #7c6855;
   --ink: #29251f;
   --ink-light: #ffffff;
-  --accent: #C87E1E;
-  --font-mono: 'IBM Plex Mono', monospace;
-  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --accent: #c87e1e;
+  --font-mono: "IBM Plex Mono", monospace;
+  --font-serif: "Cormorant Garamond", Georgia, serif;
 }
 
 html,
@@ -30,7 +30,7 @@ body {
 .top-banner {
   width: 100%;
   height: 60px;
-  background-color: #FDF9F5;
+  background-color: #fdf9f5;
   color: var(--ink);
   display: flex;
   align-items: center;
@@ -94,7 +94,9 @@ body {
 .header-left a,
 .header-right a {
   font-size: 13px;
-  transition: opacity 0.2s ease, text-decoration-color 0.2s ease;
+  transition:
+    opacity 0.2s ease,
+    text-decoration-color 0.2s ease;
 }
 
 .header-left a:hover,
@@ -306,7 +308,7 @@ body {
     height: 30px;
     border: none;
     border-radius: 0;
-    background-color: #F2F2F2;
+    background-color: #f2f2f2;
     cursor: pointer;
     z-index: 101;
   }
@@ -377,105 +379,111 @@ body {
 
   .drawer-nav .order-btn,
   .drawer-nav a.order-btn {
-   display: inline-block;
-   width: auto;
-   padding: 0 0 3px 0;
-   margin: 0;
-   background: transparent;
-   background-color: transparent;
-   color: var(--ink);
-   border-radius: 0;
+    display: inline-block;
+    width: auto;
+    padding: 0 0 3px 0;
+    margin: 0;
+    background: transparent;
+    background-color: transparent;
+    color: var(--ink);
+    border-radius: 0;
   }
 
   .drawer-nav .order-btn:hover,
   .drawer-nav a.order-btn:hover {
-   background: transparent;
-   background-color: transparent;
-   color: rgba(28, 28, 28, 0.58);
-   border-bottom-color: currentColor;
+    background: transparent;
+    background-color: transparent;
+    color: rgba(28, 28, 28, 0.58);
+    border-bottom-color: currentColor;
   }
 
   .drawer-summary {
-  list-style: none;
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  cursor: pointer;
-  font-family: var(--font-mono);
-  font-size: 13px;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--ink);
-  transition: color 0.2s ease;
-}
+    list-style: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    font-family: var(--font-mono);
+    font-size: 13px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--ink);
+    transition: color 0.2s ease;
+  }
 
-.drawer-summary::-webkit-details-marker {
-  display: none;
-}
+  .drawer-summary::-webkit-details-marker {
+    display: none;
+  }
 
-.drawer-label,
-.drawer-nav > a {
-  display: inline-block;
-  width: fit-content;
-  max-width: max-content;
-  align-self: flex-start;
-  padding-bottom: 3px;
-  border-bottom: 1px solid transparent;
-  transition: color 0.2s ease, border-color 0.2s ease;
-}
+  .drawer-label,
+  .drawer-nav > a {
+    display: inline-block;
+    width: fit-content;
+    max-width: max-content;
+    align-self: flex-start;
+    padding-bottom: 3px;
+    border-bottom: 1px solid transparent;
+    transition:
+      color 0.2s ease,
+      border-color 0.2s ease;
+  }
 
-.drawer-summary:hover,
-.drawer-nav > a:hover {
-  color: rgba(28, 28, 28, 0.58);
-}
+  .drawer-summary:hover,
+  .drawer-nav > a:hover {
+    color: rgba(28, 28, 28, 0.58);
+  }
 
-.drawer-summary:hover .drawer-label,
-.drawer-dropdown[open] .drawer-label,
-.drawer-nav > a:hover {
-  border-bottom-color: currentColor;
-}
+  .drawer-summary:hover .drawer-label,
+  .drawer-dropdown[open] .drawer-label,
+  .drawer-nav > a:hover {
+    border-bottom-color: currentColor;
+  }
 
-.drawer-arrow {
-  display: inline-block;
-  color: var(--accent);
-  font-weight: 600;
-  letter-spacing: 0;
-  transition: transform 0.2s ease, color 0.2s ease;
-}
+  .drawer-arrow {
+    display: inline-block;
+    color: var(--accent);
+    font-weight: 600;
+    letter-spacing: 0;
+    transition:
+      transform 0.2s ease,
+      color 0.2s ease;
+  }
 
-.drawer-dropdown[open] .drawer-arrow {
-  transform: rotate(90deg);
-  color: var(--accent);
-}
+  .drawer-dropdown[open] .drawer-arrow {
+    transform: rotate(90deg);
+    color: var(--accent);
+  }
 
-.drawer-submenu {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 14px;
-  padding: 16px 0 4px 12px;
-}
+  .drawer-submenu {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 16px 0 4px 12px;
+  }
 
-.drawer-nav .drawer-submenu a {
-  text-transform: none;
-  font-size: 14.5px;
-  font-weight: 400;
-  letter-spacing: 0.04em;
-  padding-bottom: 2px;
-  border-bottom: 1px solid transparent;
-  transition: color 0.2s ease, border-color 0.2s ease;
-}
+  .drawer-nav .drawer-submenu a {
+    text-transform: none;
+    font-size: 14.5px;
+    font-weight: 400;
+    letter-spacing: 0.04em;
+    padding-bottom: 2px;
+    border-bottom: 1px solid transparent;
+    transition:
+      color 0.2s ease,
+      border-color 0.2s ease;
+  }
 
-.drawer-nav .drawer-submenu .drawer-view-all {
-  text-transform: uppercase;
-  letter-spacing: 0.14em;
-  font-size: 14px;
-}
+  .drawer-nav .drawer-submenu .drawer-view-all {
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    font-size: 14px;
+  }
 
-.drawer-nav .drawer-submenu a:hover {
-  color: rgba(28, 28, 28, 0.58);
-  border-bottom-color: currentColor;
-}
+  .drawer-nav .drawer-submenu a:hover {
+    color: rgba(28, 28, 28, 0.58);
+    border-bottom-color: currentColor;
+  }
 
   .menu-toggle:checked ~ .drawer-backdrop {
     pointer-events: auto;
@@ -654,7 +662,7 @@ body {
   font-size: 32px;
   line-height: 1.15;
   font-weight: 500;
-  padding-top: 50%; 
+  padding-top: 50%;
 }
 
 .happenings-top-cards {
@@ -743,7 +751,7 @@ body {
 }
 
 .happening-title {
-  color: #231F20;
+  color: #231f20;
   font-size: 12px;
   letter-spacing: 0.08em;
   line-height: 1.3;
@@ -753,7 +761,7 @@ body {
 }
 
 .happening-text {
-  color: #231F20;
+  color: #231f20;
   font-size: 13px;
   line-height: 2;
   letter-spacing: 0.01;
@@ -773,14 +781,17 @@ body {
   padding: 16px 40px;
   border: 1px solid var(--accent);
   background-color: transparent;
-  color: #231F20;
+  color: #231f20;
   font-size: 11px;
   font-weight: 500;
   -webkit-text-stroke: 0.35px currentColor;
   letter-spacing: 0.25em;
   text-transform: uppercase;
   text-decoration: none;
-  transition: background-color 0.2s ease, color 0.2s ease, opacity 0.2s ease;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    opacity 0.2s ease;
 }
 
 .happening-btn:hover {
@@ -909,7 +920,7 @@ body {
     line-height: 1.6;
     text-transform: uppercase;
     text-decoration: none;
-    color: #231F20;
+    color: #231f20;
     margin-top: 16px;
   }
 }
@@ -937,7 +948,7 @@ body {
   margin: 0 0 40px 0;
   font-size: 16px;
   font-weight: 600;
-  color: #231F20;
+  color: #231f20;
 }
 
 .gift-card-text {
@@ -945,7 +956,7 @@ body {
   font-size: 12px;
   line-height: 2;
   letter-spacing: 0.07em;
-  color: #231F20;
+  color: #231f20;
 }
 
 .gift-card-link {
@@ -957,7 +968,7 @@ body {
   letter-spacing: 0.2em;
   text-transform: uppercase;
   text-decoration: none;
-  color: #231F20;
+  color: #231f20;
   transition: opacity 0.2s ease;
   margin-top: 40px;
 }
@@ -1027,7 +1038,7 @@ body {
   font-weight: 600;
   line-height: 1.4;
   letter-spacing: 0.03em;
-  color: #231F20;
+  color: #231f20;
 }
 
 .inside-stories-text {
@@ -1095,7 +1106,7 @@ body {
   font-weight: 600;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: #231F20;
+  color: #231f20;
 }
 
 .about-craft-heading {
@@ -1105,7 +1116,7 @@ body {
   font-weight: 400;
   line-height: 1.45;
   letter-spacing: 0.04em;
-  color: #231F20;
+  color: #231f20;
 }
 
 .about-craft-description {
@@ -1126,7 +1137,7 @@ body {
   text-decoration: none;
   border-bottom: 1px solid var(--accent);
   padding-bottom: 8px;
-  color: #231F20;
+  color: #231f20;
 }
 
 .about-quote-block {
@@ -1144,7 +1155,7 @@ body {
   line-height: 1.65;
   letter-spacing: 0.08em;
   word-spacing: 0.12em;
-  color: #231F20;
+  color: #231f20;
 }
 
 .about-quote-source {
@@ -1174,7 +1185,6 @@ body {
 }
 
 /* ---------- tartine books ---------- */
-
 
 .tartine-at-home-section {
   width: 100%;
@@ -1216,7 +1226,9 @@ body {
   padding: 28px 28px 22px;
   cursor: pointer;
   overflow: hidden;
-  transition: opacity 0.2s ease, filter 0.2s ease;
+  transition:
+    opacity 0.2s ease,
+    filter 0.2s ease;
 }
 
 .tartine-book-cover {
@@ -1274,7 +1286,7 @@ body {
   font-size: clamp(16px, 1.3vw, 18px);
   font-weight: 600;
   letter-spacing: 0.12em;
-  color: #231F20;
+  color: #231f20;
 }
 
 .tartine-at-home-text {
@@ -1340,7 +1352,7 @@ body {
 }
 
 .tartine-carousel-btn:hover {
-  background-color: #231F20;
+  background-color: #231f20;
 }
 
 .tartine-carousel-btn:focus,
@@ -1567,7 +1579,7 @@ body {
 .tartine-footer-tagline {
   flex-basis: 100%;
   margin: 0;
-  color: #973A31;
+  color: #973a31;
   font-size: 22px;
   font-weight: 500;
   line-height: 1.3;
@@ -1614,7 +1626,8 @@ body {
   gap: 6px;
 }
 
-.tartine-footer-badge-content a, li {
+.tartine-footer-badge-content a,
+li {
   font-family: "IBM Plex Mono", monospace;
   font-size: 14.5px;
   color: #111111;
@@ -1699,14 +1712,11 @@ body {
   }
 }
 
-
-
 /* locations - view all (page) ------------------------------ */
-
 
 .locations-hero {
   width: 100%;
-  background-color: #0B4A5D;
+  background-color: #0b4a5d;
   color: #ffffff;
   min-height: 600px;
   padding: 84px 32px;
@@ -1746,7 +1756,9 @@ body {
   gap: 6px;
   color: #ffffff;
   text-decoration: none;
-  transition: opacity 0.2s ease, transform 0.2s ease;
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease;
 }
 
 .region-card:hover {
@@ -1886,7 +1898,7 @@ body {
   max-width: 440px;
 }
 
-#korea .location-details  {
+#korea .location-details {
   margin-top: -68px;
 }
 
@@ -2056,17 +2068,14 @@ body {
   }
 }
 
-
-
 /* THE BAKERY (PAGE) -------------------------------- */
-
-
 
 .bakery-hero {
   position: relative;
   min-height: calc(100vh - 115px);
   display: flex;
   align-items: center;
+  justify-content: flex-end;
   overflow: hidden;
 }
 
@@ -2087,19 +2096,21 @@ body {
   position: relative;
   z-index: 1;
   width: 100%;
-  max-width: 1440px;
-  margin: 0 100px 280px 800px;
-  padding: 56px 0 56px 32px;
+  max-width: none;
+  margin: 0 auto;
+  padding: 56px clamp(14px, 7vw, 100px) clamp(48px, 12vh, 160px) 24px;
   display: flex;
   justify-content: flex-end;
+  align-items: flex-end;
 }
 
 .bakery-info-card {
   width: 100%;
-  max-width: 560px;
+  max-width: min(560px, 100%);
   background-color: #f4f3ef;
   color: #1c1c1c;
-  padding: 44px 48px;
+  padding: clamp(28px, 3vw, 44px) clamp(24px, 3.5vw, 48px);
+  box-sizing: border-box;
 }
 
 .bakery-card-title {
@@ -2194,27 +2205,91 @@ body {
   opacity: 0.7;
 }
 
-@media (max-width: 900px) {
+.bakery-card-open-daily {
+  display: none;
+}
+
+@media (max-width: 1024px) {
   .bakery-hero {
+    display: flex;
+    flex-direction: column;
     min-height: auto;
-    display: block;
+    overflow: visible;
   }
 
   .bakery-hero-media {
     position: relative;
-    height: 320px;
+    width: 100%;
+    height: auto;
+    min-height: calc(100vh - 115px);
+    z-index: 0;
+  }
+
+  .bakery-hero-media img {
+    width: 100%;
+    height: 100%;
+    min-height: calc(100vh - 115px);
+    object-fit: cover;
+    display: block;
   }
 
   .bakery-hero-inner {
-    padding: 24px 20px;
-    justify-content: stretch;
+    position: static;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 44px 32px 56px;
+    display: block;
+    background-color: var(--ink-light, #fdf9f5);
   }
 
   .bakery-info-card {
+    width: 100%;
     max-width: none;
-    padding: 28px 22px;
+    background-color: transparent;
+    color: var(--ink, #1c1c1c);
+    padding: 0;
   }
-} 
+
+  .bakery-card-title {
+    margin-bottom: 22px;
+    font-size: 40px;
+    font-weight: 500;
+  }
+
+  .bakery-card-address {
+    font-size: 16px;
+    line-height: 1.55;
+    margin-bottom: 24px;
+  }
+
+  .bakery-card-label,
+  .bakery-card-hours {
+    display: none;
+  }
+
+  .bakery-card-open-daily {
+    display: block;
+    margin: 0 0 24px;
+    font-size: 16px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .bakery-card-actions {
+    margin-bottom: 24px;
+  }
+
+  .bakery-order-link {
+    font-size: 16px;
+    letter-spacing: 0.12em;
+  }
+
+  .bakery-card-email {
+    font-size: 16px;
+    letter-spacing: 0.08em;
+  }
+}
 
 /* Order From The Bakery section -----------*/
 
@@ -2315,22 +2390,56 @@ body {
   line-height: 1.3;
 }
 
-@media (max-width: 900px) {
+@media (max-width: 767px) {
+  .bakery-order-section {
+    padding: 36px 16px 40px;
+  }
+
   .bakery-order-grid {
     grid-template-columns: 1fr;
+    gap: 16px;
+    border: none;
+    background-color: transparent;
   }
 
   .bakery-order-col {
-    padding: 24px 16px;
+    min-height: auto;
+    border: 1px solid rgba(28, 28, 28, 0.2);
+    background-color: #f4f3ef;
+    padding: 28px 20px 32px;
   }
 
   .bakery-order-col + .bakery-order-col {
-    border-left: none;
+    border-left: 1px solid rgba(28, 28, 28, 0.2);
     border-top: 1px solid rgba(28, 28, 28, 0.2);
   }
 
+  .bakery-order-col--now {
+    padding: 26px 20px 30px;
+    background-color: #fdf9f5;
+  }
+
+  .bakery-order-col-title {
+    margin-bottom: 18px;
+    font-size: 16px;
+    letter-spacing: 0.12em;
+  }
+
   .bakery-order-btn--single {
-    margin-top: 16px;
+    margin-top: 0;
+  }
+
+  .bakery-order-btn {
+    max-width: 310px;
+    padding: 10px 16px;
+  }
+
+  .bakery-order-btn-title {
+    font-size: 12px;
+  }
+
+  .bakery-order-btn-sub {
+    font-size: 11px;
   }
 }
 
@@ -2494,6 +2603,7 @@ body {
 
 .bakery-about-block p {
   letter-spacing: 0.05em;
+  padding-bottom: 25px;
 }
 
 .bakery-about-copy p:last-child,
@@ -2582,28 +2692,119 @@ body {
   display: block;
 }
 
-@media (max-width: 900px) {
+@media (max-width: 1024px) {
   .bakery-about-section {
-    padding: 40px 20px 64px;
+    padding: 36px 24px 56px;
   }
 
-  .bakery-about-row {
-    grid-template-columns: 1fr;
-    gap: 24px;
-  }
-
+  .bakery-about-row,
   .bakery-about-row--intro,
-  .bakery-about-row--dining {
-    margin-bottom: 48px;
+  .bakery-about-row--dining,
+  .bakery-about-row--orders {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    margin: 0;
+    padding: 0;
+  }
+
+  .bakery-about-col-left,
+  .bakery-about-col-right,
+  .bakery-about-col-left1,
+  .bakery-about-col-right1,
+  .bakery-about-col-right2 {
+    width: 100%;
+    max-width: none;
+    height: auto;
+    margin: 0;
+    padding: 0;
+    justify-content: flex-start;
+  }
+
+  .bakery-about-title {
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    margin-bottom: 18px;
+  }
+  .bakery-about-copy {
+    max-width: none;
+    width: 100%;
   }
 
   .bakery-about-copy,
   .bakery-about-block {
     max-width: none;
+    width: 100%;
   }
 
-  .bakery-about-row--orders .bakery-about-col-right1 {
-    order: -1;
+  .bakery-about-copy p {
+    width: 100%;
+    max-width: none;
+    font-size: 13px;
+    line-height: 1.65;
+    margin-bottom: 18px;
+  }
+
+  .bakery-about-row--dining .bakery-about-media {
+    width: 100%;
+    max-width: 680px;
+    margin-top: 12px;
+    margin-bottom: 32px;
+    aspect-ratio: 4 / 3;
+    max-height: none;
+  }
+
+  .bakery-about-subhead {
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    margin-bottom: 14px;
+  }
+
+  .bakery-about-block p {
+    font-size: 13px;
+    line-height: 1.65;
+    padding-bottom: 16px;
+  }
+
+  .bakery-about-menu-link {
+    margin-top: 10px;
+    margin-bottom: 34px;
+    font-size: 12.5px;
+  }
+
+  .bakery-about-row--orders .bakery-about-col-right2 {
+    order: 1;
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 0;
+    margin-bottom: 24px;
+  }
+
+  .bakery-about-row--orders .bakery-about-col-left1 {
+    order: 2;
+    margin-bottom: 0;
+  }
+
+  .bakery-about-row--orders .bakery-about-media--tall {
+    width: 100%;
+    max-width: 680px;
+    aspect-ratio: 4 / 3;
+    max-height: none;
+    overflow: hidden;
+  }
+
+  .bakery-about-row--orders .bakery-about-media--tall img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .bakery-about-action-link {
+    margin-top: 14px;
+    font-size: 13px;
   }
 }
 
@@ -2654,7 +2855,7 @@ body {
 
 .bakery-showcase-heading {
   margin: 0 0 14px;
-  font-size: 11px;
+  font-size: 18px;
   font-weight: 500;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -2662,14 +2863,14 @@ body {
 }
 
 .bakery-showcase-heading--titlecase {
-  font-size: 13px;
+  font-size: 18px;
   letter-spacing: 0.02em;
   text-transform: none;
 }
 
 .bakery-showcase-copy {
   max-width: 390px;
-  font-size: 12.5px;
+  font-size: 14px;
   line-height: 1.65;
   color: var(--ink, #1c1c1c);
 }
@@ -2698,7 +2899,7 @@ body {
   align-items: center;
   gap: 6px;
   width: fit-content;
-  font-size: 11px;
+  font-size: 16px;
   font-weight: 500;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -2711,21 +2912,394 @@ body {
   opacity: 0.8;
 }
 
-@media (max-width: 900px) {
+@media (max-width: 1024px) {
   .bakery-showcase-section {
-    padding: 20px 20px 64px;
+    padding: 28px 24px 72px;
   }
 
   .bakery-showcase-grid {
-    grid-template-columns: 1fr;
-    gap: 44px;
+    display: flex;
+    flex-direction: column;
+    gap: 52px;
   }
 
   .bakery-showcase-stack {
-    gap: 44px;
+    display: flex;
+    flex-direction: column;
+    gap: 52px;
+  }
+
+  .bakery-showcase-card {
+    width: 100%;
+  }
+
+  .bakery-showcase-media {
+    width: 100%;
+    max-width: 680px;
+    aspect-ratio: 4 / 3;
+    margin-inline: auto;
+    margin-bottom: 60px;
+  }
+
+  .bakery-showcase-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+  }
+
+  .bakery-showcase-heading {
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    margin-bottom: 12px;
+  }
+
+  .bakery-showcase-heading--titlecase {
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: 0.02em;
+    text-transform: none;
   }
 
   .bakery-showcase-copy {
-    max-width: none;
+    max-width: 520px;
+    font-size: 13px;
+    line-height: 1.65;
+  }
+
+  .bakery-showcase-link {
+    margin-top: 18px;
+    font-size: 13px;
+    align-self: center;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+/* Visit The Bakery MAP -------------- */
+
+.bakery-visit-section {
+  padding: 56px 24px 96px;
+  background-color: var(--ink-light, #fdf9f5);
+}
+
+.bakery-visit-container {
+  max-width: 1360px;
+  margin: 0 auto;
+}
+
+.bakery-visit-row--location {
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+  column-gap: 64px;
+  align-items: center;
+}
+
+.bakery-visit-map-col > div {
+  position: relative !important;
+  width: 640px !important;
+  max-width: 100% !important;
+  height: 440px !important;
+  overflow: hidden;
+}
+
+.bakery-visit-map-col > div > iframe {
+  width: 640px !important;
+  max-width: 100% !important;
+  height: 440px !important;
+  border: 0;
+  display: block;
+}
+
+.bakery-visit-map,
+.bakery-visit-map iframe,
+.bakery-visit-map img {
+  width: 100%;
+  max-width: 560px;
+  height: 360px;
+  object-fit: cover;
+  display: block;
+}
+
+.bakery-visit-details-col {
+  max-width: 400px;
+  justify-self: start;
+  width: 100%;
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--ink, #1c1c1c);
+}
+
+.bakery-visit-heading {
+  margin: 0 0 20px;
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink, #1c1c1c);
+}
+
+.bakery-visit-address {
+  font-style: normal;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  margin-bottom: 24px;
+  font-size: 14px;
+}
+
+.bakery-visit-address a {
+  color: inherit;
+  text-decoration: none;
+  width: fit-content;
+  margin-top: 2px;
+}
+
+.bakery-visit-hours {
+  margin: 0 0 26px;
+  max-width: none;
+  width: 100%;
+}
+
+.bakery-visit-hour-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 4px 0;
+  font-size: 14px;
+  letter-spacing: 0.05em;
+}
+
+.bakery-visit-hour-row dt {
+  text-transform: uppercase;
+}
+
+.bakery-visit-hour-row dd {
+  margin: 0;
+  white-space: nowrap;
+}
+
+.bakery-visit-socials {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+}
+
+.bakery-visit-socials a {
+  color: #973a31;
+  text-decoration: none;
+  width: fit-content;
+}
+
+.bakery-visit-socials a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 1024px) {
+  .bakery-visit-row--location {
+    grid-template-columns: 1fr;
+    row-gap: 32px;
+  }
+
+  .bakery-visit-map-col > div,
+  .bakery-visit-map-col > div > iframe {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: 620px !important;
+  }
+
+  .bakery-visit-details-col {
+    max-width: 100%;
+    justify-self: stretch;
+  }
+}
+
+/* Country Bread Recipe Section---------------*/
+
+.bakery-recipe-section {
+  padding: 24px 24px 96px;
+  background-color: var(--ink-light, #fdf9f5);
+}
+
+.bakery-recipe-container {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.bakery-recipe-photo {
+  width: 100%;
+  margin-bottom: 48px;
+  background-color: rgba(28, 28, 28, 0.05);
+}
+
+.bakery-recipe-photo img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.bakery-recipe-card {
+  max-width: 780px;
+  margin: 0 auto;
+  border: 1px solid rgba(28, 28, 28, 0.16);
+  padding: 52px 64px;
+  color: var(--ink, #1c1c1c);
+  display: flex;
+  flex-direction: column;
+}
+
+.bakery-recipe-title {
+  margin: 0 0 24px;
+  font-size: 32px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--ink, #1c1c1c);
+}
+
+.bakery-recipe-meta {
+  list-style: disc;
+  margin: 0 0 28px 18px;
+  padding: 0;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.bakery-recipe-description {
+  max-width: 660px;
+  margin: 0 0 44px;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.bakery-recipe-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+  padding-left: 48px;
+}
+
+.bakery-recipe-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 185px;
+  padding: 16px 40px;
+  border: 1px solid var(--accent);
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--ink, #1c1c1c);
+  background-color: transparent;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.bakery-recipe-btn:hover,
+.bakery-recipe-btn:focus-visible {
+  background-color: var(--ink, #1c1c1c);
+  border-color: var(--ink, #1c1c1c);
+  color: var(--ink-light, #1c1c1c);
+}
+
+@media (max-width: 1024px) {
+  .bakery-recipe-section .bakery-recipe-container,
+  .bakery-recipe-section .bakery-recipe-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .bakery-recipe-section img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  .bakery-recipe-section .bakery-recipe-card,
+  .bakery-recipe-section .bakery-recipe-box {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .bakery-recipe-section .bakery-recipe-actions,
+  .bakery-recipe-section .bakery-recipe-buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+}
+
+/* Bakery 5-Photo Collage Section -----------*/
+
+.bakery-gallery-section {
+  padding: 24px 24px 96px;
+  background-color: var(--ink-light, #fdf9f5);
+}
+
+.bakery-gallery-container {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.bakery-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 16px;
+}
+
+.bakery-gallery-item {
+  margin: 0;
+  overflow: hidden;
+  background-color: rgba(28, 28, 28, 0.05);
+  height: 460px; /* ქვედა 3 ვერტიკალური ფოტოს სიმაღლე */
+}
+
+/* ზედა რიგი: მარცხენა ფართო, მარჯვენა შედარებით ვიწრო */
+.bakery-gallery-item--wide {
+  grid-column: span 4;
+  height: 490px;
+}
+
+.bakery-gallery-item--tall {
+  grid-column: span 2;
+  height: 490px;
+}
+
+/* ქვედა რიგი: 3 თანაბარი სვეტი */
+.bakery-gallery-item:nth-child(n + 3) {
+  grid-column: span 2;
+}
+
+.bakery-gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+@media (max-width: 767px) {
+  .bakery-gallery-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .bakery-gallery-section {
+    padding-bottom: 24px;
+  }
+
+  .bakery-gallery-item,
+  .bakery-gallery-item--wide,
+  .bakery-gallery-item--tall,
+  .bakery-gallery-item:nth-child(n + 3) {
+    grid-column: auto;
+    height: 353px;
   }
 }
