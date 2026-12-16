@@ -5,7 +5,269 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Our Story - Tartine Bakery</title>
 
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="top-banner">
+    <p><a href="#preorder">Click here</a> to pre-order your holiday pastry and pies</p>
+  </div>
+
+  <header class="header">
+
+<!---------burger menu-------->
+
+    <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-hidden="true">
+
+<label for="menu-toggle" class="burger-btn" aria-label="Open menu">
+  <span></span>
+  <span></span>
+  <span></span>
+</label>
+
+<div class="drawer-backdrop">
+  <label for="menu-toggle" class="drawer-overlay" aria-label="Close menu"></label>
+
+  <aside class="mobile-drawer" aria-label="Mobile navigation">
+    <label for="menu-toggle" class="drawer-close" aria-label="Close menu">&times;</label>
+
+    <nav class="drawer-nav" aria-label="Drawer navigation">
+  <details class="drawer-dropdown">
+    <summary class="drawer-summary">
+      <span class="drawer-label">LOCATIONS</span>
+      <span class="drawer-arrow">&gt;</span>
+    </summary>
+    <div class="drawer-submenu">
+  <a href="locations.html" class="drawer-view-all">VIEW ALL</a>
+  <a href="locations.html"><strong>Bay Area</strong></a>
+  <a href="the-bakery.html">The Bakery</a>
+  <a href="locations.html"><strong>LA</strong></a>
+  <a href="venice.html">Venice</a>
+  <a href="korea.html"><strong>Korea</strong></a>
+  <a href="korea.html#hannam">Hannam</a>
+  <a href="korea.html#korea-yangjae">Yangjae</a>
+</div>
+  </details>
+
+  <details class="drawer-dropdown">
+    <summary class="drawer-summary">
+      <span class="drawer-label">ABOUT US</span>
+      <span class="drawer-arrow">&gt;</span>
+    </summary>
+    <div class="drawer-submenu">
+      <a href="about-us.html" class="drawer-view-all">VIEW ALL</a>
+      <a href="our-story.html">Our Story</a>
+      <a href="#our-bread">Our Bread</a>
+    </div>
+  </details>
+
+  <a href="#order" class="drawer-link order-btn">ORDER</a>
+  <a href="#press" class="drawer-link">PRESS</a>
+</nav>
+  </aside>
+</div>
+
+    <nav class="header-left" aria-label="Primary Navigation">
+      <div class="nav-dropdown">
+  <a href="#locations" class="dropdown-toggle">LOCATIONS</a>
+  <div class="dropdown-menu">
+  <a href="locations.html" class="dropdown-view-all">VIEW ALL</a>
+  <a href="locations.html" class="dropdown-region-link"><strong>Bay Area</strong></a>
+  <a href="the-bakery.html">The Bakery</a>
+  <a href="locations.html" class="dropdown-region-link"><strong>LA</strong></a>
+  <a href="venice.html">Venice</a>
+  <a href="korea.html" class="dropdown-region-link"><strong>Korea</strong></a>
+  <a href="korea.html#hannam">Hannam</a>
+  <a href="korea.html#korea-yangjae">Yangjae</a>
+</div>
+</div>
+<div class="nav-dropdown">
+  <a href="#about" class="dropdown-toggle">ABOUT US</a>
+  <div class="dropdown-menu">
+    <a href="about-us.html" class="dropdown-view-all">VIEW ALL</a>
+    <a href="our-story.html">Our Story</a>
+    <a href="#our-bread">Our Bread</a>
+  </div>
+</div>
+    </nav>
+
+    <a href="#" class="logo">TARTINE</a>
+
+    <div class="header-right">
+      <a href="#shipping">NATIONAL SHIPPING</a>
+      <a href="#order" class="order-btn">ORDER</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!----------our story---hero------------>
+
+    <section class="story-hero" aria-label="Our Story">
+  <div class="story-hero__media">
+    <img
+      src="images/Tartine_Portraits-8463.jpg"
+      alt="Elisabeth Prueitt and Chad Robertson standing in front of bakery ovens"
+      class="story-hero__img"
+    />
+  </div>
+
+  <div class="story-hero__overlay">
+    <div class="story-hero__content">
+      <h1 class="story-hero__title">Our Story</h1>
+      <p class="story-hero__subtitle">DISCOVERING THE TARTINE WAY</p>
+    </div>
+  </div>
+</section>
+
+<!-------------tartine began with a mission------------>
+
+<section class="story-mission" aria-label="Our Mission">
+  <div class="story-mission__inner">
+    <div class="story-mission__box">
+      <p class="story-mission__eyebrow">TARTINE BEGAN WITH A MISSION:</p>
+      <h2 class="story-mission__quote">
+        Bring bread with an old-soul into the lives of our friends in California.
+      </h2>
+      <p class="story-mission__description">
+        Using a wood fired brick oven, Chad Robertson baked bread and Elisabeth
+        Prueitt created rustic, elegant pastries using many of the techniques they
+        had learned abroad.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!--------------2 images----------->
+
+<section class="story-gallery" aria-label="Bakery and Founders Gallery">
+  <div class="story-gallery__inner">
+    <div class="story-gallery__grid">
+      <figure class="story-gallery__item story-gallery__item--left">
+        <img
+          src="images/chad-liz-drink-wine.jpg"
+          alt="Tartine founders at a table"
+          class="story-gallery__img"
+        />
+      </figure>
+
+      <figure class="story-gallery__item story-gallery__item--right">
+        <img
+          src="images/chad-turns-dough.jpg"
+          alt="Baking sourdough loaves in bannetons"
+          class="story-gallery__img"
+        />
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!---------diagonal questions---------->
+
+<section class="story-questions" aria-label="Guiding Questions">
+  <div class="story-questions__inner">
+    <div class="story-questions__item story-questions__item--first">
+      <p class="story-questions__text">
+        WHAT IF WE FOUND WHAT WORKED BY CONTINUING TO LOOK FOR WHAT MIGHT?
+      </p>
+    </div>
+
+    <div class="story-questions__item story-questions__item--second">
+      <p class="story-questions__text">
+        WHAT IF A BAKERY KEPT ITS HEART AND SOUL, BUT ALWAYS REMAINED OPEN TO
+        NEW IDEAS?
+      </p>
+    </div>
+
+    <div class="story-questions__item story-questions__item--third">
+      <p class="story-questions__text">
+        WHAT IF A STRONG SENSE OF PLACE COULD SUCCESSFULLY GO MORE PLACES?
+      </p>
+    </div>
+  </div>
+</section>
+
+<!----------wide image section---------->
+
+<section class="story-feature-photo" aria-label="Coastal Story Photo">
+  <div class="story-feature-photo__inner">
+    <figure class="story-feature-photo__frame">
+      <img
+        src="images/tartine-bread_chad-surf-close_7094169393_o.jpg"
+        alt="Two people overlooking the ocean coast"
+        class="story-feature-photo__img"
+      />
+    </figure>
+  </div>
+</section>
+
+<!-----------closing philosophy--------->
+
+<section class="story-closing" aria-label="Our Philosophy">
+  <div class="story-closing__inner">
+    <div class="story-closing__box">
+      <p class="story-closing__eyebrow">
+        WHAT IF OLD IDEAS ABOUT GRAIN COULD BE UPROOTED SO THAT NEW NOTIONS ABOUT
+        NUTRITION COULD TAKE HOLD?
+      </p>
+
+      <p class="story-closing__paragraph">
+        Since our founding, we've been driven by what we didn't know and what we
+        wanted to find out. We've constantly sought new ways to do the undone in
+        the spirit of always doing it better.
+      </p>
+
+      <p class="story-closing__paragraph">
+        We believe our point of view sets us apart, and we are grateful for the
+        friends who have given us the strength to go further than we could have
+        alone. And while we've grown, we remain dedicated to the refinement of
+        less as the very best kind of more. Always furthering a warmth and
+        generosity of spirit and place and flavor. 20 years ago, we called it
+        Tartine.
+      </p>
+
+      <p class="story-closing__footer-line">
+        WHAT MADE US THEN, WE STILL MAKE EVERY DAY.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+  </main>
     
-    
+
+  <!----------burger-menu---------->
+
+  <script>
+  const dropdowns = document.querySelectorAll(".nav-dropdown");
+
+  dropdowns.forEach((dropdown) => {
+    const toggle = dropdown.querySelector(".dropdown-toggle");
+
+    toggle.addEventListener("click", (e) => {
+      e.preventDefault();
+      const isOpen = dropdown.classList.contains("open");
+
+      dropdowns.forEach((item) => item.classList.remove("open"));
+      if (!isOpen) {
+        dropdown.classList.add("open");
+      }
+    });
+  });
+
+  document.addEventListener("click", (e) => {
+    if (!e.target.closest(".nav-dropdown")) {
+      dropdowns.forEach((item) => item.classList.remove("open"));
+    }
+  });
+</script>
+
 </body>
 </html>
