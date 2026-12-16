@@ -15,6 +15,9 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+
+  <!-------------click here----------->
+
     <div class="top-banner">
     <p><a href="#preorder">Click here</a> to pre-order your holiday pastry and pies</p>
   </div>
@@ -63,15 +66,15 @@
     <div class="drawer-submenu">
       <a href="about-us.html" class="drawer-view-all">VIEW ALL</a>
       <a href="our-story.html">Our Story</a>
-      <a href="#our-bread">Our Bread</a>
     </div>
   </details>
 
-  <a href="#order" class="drawer-link order-btn">ORDER</a>
-  <a href="#press" class="drawer-link">PRESS</a>
+  <a href="#order" class="drawer-link order-btn" data-order-open>ORDER</a>
 </nav>
   </aside>
 </div>
+
+<!-------------header buttons------------->
 
     <nav class="header-left" aria-label="Primary Navigation">
       <div class="nav-dropdown">
@@ -92,7 +95,6 @@
   <div class="dropdown-menu">
     <a href="about-us.html" class="dropdown-view-all">VIEW ALL</a>
     <a href="our-story.html">Our Story</a>
-    <a href="#our-bread">Our Bread</a>
   </div>
 </div>
     </nav>
@@ -101,9 +103,11 @@
 
     <div class="header-right">
       <a href="#shipping">NATIONAL SHIPPING</a>
-      <a href="#order" class="order-btn">ORDER</a>
+      <a href="#order" class="order-btn" data-order-open>ORDER</a>
     </div>
   </header>
+
+<!------------------hero------------->
 
   <main class="locations-page">
     <section class="locations-hero" aria-label="Regions overview">
@@ -176,7 +180,8 @@
   </div>
 </section>
 
-<!-- --------LA--------- -->
+<!----------LA----------->
+
 <section id="la" class="region-section" aria-labelledby="la-title">
   <div class="region-section-inner">
     <h2 id="la-title" class="region-section-heading">LA</h2>
@@ -218,7 +223,8 @@
   </div>
 </section>
 
-<!-- --------Korea--------- -->
+<!----------Korea----------->
+
 <section id="korea" class="region-section" aria-labelledby="korea-title">
   <div class="region-section-inner">
     <h2 id="korea-title" class="region-section-heading">Korea</h2>
@@ -247,7 +253,8 @@
   </div>
 </section>
 
-<!-- --------Korea / Yangjae--------- -->
+<!----------Korea / Yangjae----------->
+
 <section id="korea-yangjae" class="region-section" aria-labelledby="korea-yangjae-title">
   <div class="region-section-inner">
     
@@ -287,7 +294,7 @@
         <ul class="tartine-footer-list">
           <li><a href="locations.html">Locations</a></li>
           <li><a href="#shipping">National Shipping</a></li>
-          <li><a href="#about">About Us</a></li>
+          <li><a href="about-us.html">About Us</a></li>
           <li><a href="#careers">Join Tartine</a></li>
           <li><a href="#press">Press</a></li>
         </ul>
@@ -353,6 +360,79 @@
     if (!e.target.closest(".nav-dropdown")) {
       dropdowns.forEach((item) => item.classList.remove("open"));
     }
+  });
+</script>
+
+<!------------ORDER button in burger menu------------>
+
+<div class="order-modal" id="orderModal">
+  <div class="order-modal__backdrop" data-order-close></div>
+
+  <div class="order-modal__dialog">
+    <h2 class="order-modal__heading">ORDERING FOR</h2>
+
+    <div class="order-modal__tabs">
+      <button type="button" class="order-modal__tab is-active" data-order-tab="bay-area">
+        Bay Area
+      </button>
+      <button type="button" class="order-modal__tab" data-order-tab="la">
+        LA
+      </button>
+    </div>
+
+    <div class="order-modal__panel" data-order-panel="bay-area">
+      <a href="the-bakery.html#bakery-order-heading" class="order-modal__option">The Bakery</a>
+      <a href="korea.html#korea-yangjae" class="order-modal__option">Yangjae</a>
+    </div>
+
+    <div class="order-modal__panel" data-order-panel="la" hidden>
+      <a href="venice.html" class="order-modal__option">Venice</a>
+      <a href="korea.html#hannam" class="order-modal__option">Hannam</a>
+    </div>
+
+    <button type="button" class="order-modal__cancel" data-order-close>
+      CANCEL
+    </button>
+  </div>
+</div>
+
+<script>
+  const modal = document.getElementById("orderModal");
+
+  document.querySelectorAll("[data-order-open]").forEach((btn) => {
+    btn.addEventListener("click", (e) => {
+      e.preventDefault();
+      modal.classList.add("is-open");
+      document.body.style.overflow = "hidden";
+    });
+  });
+
+  modal.querySelectorAll("[data-order-close]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      modal.classList.remove("is-open");
+      document.body.style.overflow = "";
+    });
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") {
+      modal.classList.remove("is-open");
+      document.body.style.overflow = "";
+    }
+  });
+
+  modal.querySelectorAll("[data-order-tab]").forEach((tab) => {
+    tab.addEventListener("click", () => {
+      const target = tab.dataset.orderTab;
+
+      modal.querySelectorAll("[data-order-tab]").forEach((t) => {
+        t.classList.toggle("is-active", t === tab);
+      });
+
+      modal.querySelectorAll("[data-order-panel]").forEach((panel) => {
+        panel.hidden = panel.dataset.orderPanel !== target;
+      });
+    });
   });
 </script>
 
