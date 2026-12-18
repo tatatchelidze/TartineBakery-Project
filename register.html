@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Form - Tartine Bakery</title>
+
+     <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="register-page">
+    
+  <main class="register-wrap">
+    <section class="register-card" aria-labelledby="registerTitle">
+      <h1 class="register-title" id="registerTitle">Register</h1>
+
+      <form class="register-form" action="#" method="post">
+        <div class="register-field">
+          <label for="firstName">First Name *</label>
+          <input
+            type="text"
+            id="firstName"
+            name="first_name"
+            placeholder="e.g. Nino"
+            pattern="^[A-Za-z]+$"
+            title="Only letters are allowed"
+            required
+          />
+        </div>
+
+        <div class="register-field">
+          <label for="lastName">Last Name *</label>
+          <input
+            type="text"
+            id="lastName"
+            name="last_name"
+            placeholder="e.g. Beridze"
+            pattern="^[A-Za-z]+$"
+            title="Only letters are allowed"
+            required
+          />
+        </div>
+
+        <div class="register-field">
+          <label for="birthDate">Date of Birth *</label>
+          <input
+            type="date"
+            id="birthDate"
+            name="birth_date"
+            min="1950-01-01"
+            max="2008-12-31"
+            required
+          />
+        </div>
+
+        <fieldset class="register-fieldset">
+          <legend>Gender *</legend>
+          <div class="register-radio-group">
+            <label class="register-radio">
+              <input type="radio" name="gender" value="female" required />
+              <span>Female</span>
+            </label>
+            <label class="register-radio">
+              <input type="radio" name="gender" value="male" required />
+              <span>Male</span>
+            </label>
+            <label class="register-radio">
+              <input type="radio" name="gender" value="other" required />
+              <span>Other</span>
+            </label>
+          </div>
+        </fieldset>
+
+        <div class="register-field">
+          <label for="phone">Phone Number *</label>
+          <input
+            type="tel"
+            id="phone"
+            name="phone"
+            inputmode="numeric"
+            pattern="^5[0-9]{8,}$"
+            placeholder="5XXXXXXXX"
+            title="Phone number must start with 5 and contain at least 9 digits"
+            required
+          />
+          <span class="register-hint">Must start with 5 and contain at least 9 digits</span>
+        </div>
+
+        <div class="register-field">
+          <label for="email">Email *</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="name@gmail.com"
+            pattern="^[^\s@]+@gmail\.com$"
+            title="Email must include @gmail.com"
+            required
+          />
+            <span class="register-hint">Must be a valid @gmail.com address</span>
+        </div>
+
+        <div class="register-field">
+          <label for="region">Region *</label>
+          <select id="region" name="region" required>
+            <option value="">Select a region</option>
+            <option value="venice">Venice</option>
+            <option value="hannam">Hannam</option>
+            <option value="yangjae">Yangjae</option>
+          </select>
+        </div>
+
+        <div class="register-field">
+          <label for="comment">Additional Comment</label>
+          <textarea
+            id="comment"
+            name="comment"
+            rows="4"
+            placeholder="Write any additional information or comment..."
+          ></textarea>
+        </div>
+
+        <label class="register-consent">
+          <input type="checkbox" name="consent" required />
+          <span>I agree to the processing of my data</span>
+        </label>
+
+        <button type="submit" class="register-submit">Register</button>
+      </form>
+    </section>
+  </main>
+
+</body>
+</html>
